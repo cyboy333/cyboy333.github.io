@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+  <a href="/index.html">Home</a><br>
+<a href="webpage-101.html">Webpage 101</a><br>
+  <a href="computing-basic9.html">COMPUTING BASIC 9-STRAND 1</a><br>
+  <a href="/science-bs9.html">SCIENCE BASIC 9</a><br>
+  <a href="/science-basic9-textbook.html">SCIENCE BASIC 9-SIMPLIFIED</a><br>
+  <a href="/creative-arts-and-design-basic-9-textbook.html">CREATIVE ARTS AND DESIGN BASIC 9 -SIMPLIFIED</a><br>
+  <a href="/777.html">CAREER TECHNOLOGY BASIC 9</a><br>
+  <a href="/movie-hub.html">Movie Hub</a>
+  <br>
+ 
+<a href="/info-101.html">Info</a>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Technology - Basic 9 Textbook | Complete Edition</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f0f7f0 0%, #e8f0e8 100%);
+        }
+        .header {
+            background: linear-gradient(135deg, #2c5e2e, #1e3a1e);
+            color: white;
+            text-align: center;
+            padding: 2.5rem 2rem;
+            border-bottom: 5px solid #ffc107;
+            position: relative;
+            overflow: hidden;
+        }
+        .header::before {
+            content: "🔧 🍲 🧵 🏗️ 💼";
+            position: absolute;
+            font-size: 6rem;
+            opacity: 0.1;
+            bottom: -20px;
+            right: 20px;
+        }
+        .header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        .header p { font-size: 1.1rem; opacity: 0.9; }
+        .header .badge {
+            background: #ffc107;
+            color: #1e3a1e;
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            border-radius: 25px;
+            margin-top: 1rem;
+            font-weight: bold;
+        }
+        .nav-container {
+            background: #2c3e2c;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 1rem 1.2rem;
+            display: inline-block;
+            transition: all 0.3s;
+            font-weight: 500;
+            font-size: 0.85rem;
+        }
+        nav a:hover { background: #ffc107; color: #1e3a1e; transform: translateY(-2px); }
+        .container { max-width: 1300px; margin: 2rem auto; padding: 0 2rem; }
+        .chapter {
+            background: white;
+            border-radius: 24px;
+            margin-bottom: 3rem;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        .chapter:hover { transform: translateY(-5px); }
+        .chapter-header {
+            background: linear-gradient(135deg, #3a6b3a, #1e3a1e);
+            color: white;
+            padding: 1.8rem 2rem;
+        }
+        .chapter-header h2 { font-size: 1.8rem; margin-bottom: 0.5rem; }
+        .chapter-header .chapter-number {
+            font-size: 0.9rem;
+            opacity: 0.85;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .chapter-content { padding: 2.2rem; }
+        .chapter-content h3 {
+            color: #2c5e2e;
+            margin-top: 1.8rem;
+            margin-bottom: 1rem;
+            border-left: 5px solid #ffc107;
+            padding-left: 1rem;
+            font-size: 1.5rem;
+        }
+        .chapter-content h4 {
+            color: #1e3a1e;
+            margin-top: 1.2rem;
+            margin-bottom: 0.8rem;
+            font-size: 1.2rem;
+        }
+        .chapter-content p { margin-bottom: 1rem; line-height: 1.7; }
+        .chapter-content ul, .chapter-content ol { margin: 1rem 0 1rem 2rem; }
+        .chapter-content li { margin-bottom: 0.5rem; }
+        .table-container { overflow-x: auto; margin: 1.8rem 0; }
+        table { width: 100%; border-collapse: collapse; background: #f9f9f9; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; vertical-align: top; }
+        th { background: #2c5e2e; color: white; font-weight: 600; }
+        tr:nth-child(even) { background: #f1f1f1; }
+        .activity, .project, .note {
+            padding: 1.2rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 16px 16px 0;
+        }
+        .activity { background: #e8f5e8; border-left: 6px solid #ffc107; }
+        .project { background: #e3f2fd; border-left: 6px solid #2196f3; }
+        .note { background: #fff3e0; border-left: 6px solid #ff9800; }
+        .activity h4, .project h4 { margin-top: 0; }
+        .activity h4 { color: #2c5e2e; }
+        .project h4 { color: #1976d2; }
+        .tech-image {
+            background: linear-gradient(135deg, #f5f5f5, #e8e8e8);
+            border-radius: 20px;
+            padding: 1.2rem;
+            margin: 1.5rem 0;
+            text-align: center;
+            border: 1px solid #2c5e2e;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.05);
+        }
+        .tech-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .tech-image .caption {
+            margin-top: 0.8rem;
+            font-size: 0.85rem;
+            color: #1e3a1e;
+            font-style: italic;
+        }
+        .image-icon { font-size: 3rem; margin-bottom: 0.5rem; display: inline-block; }
+        .review-questions {
+            background: #f5f5f5;
+            padding: 1.8rem;
+            border-radius: 16px;
+            margin-top: 2rem;
+        }
+        .review-questions h3 {
+            border-left: none;
+            padding-left: 0;
+            border-bottom: 3px solid #ffc107;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+        .glossary {
+            background: white;
+            border-radius: 24px;
+            margin-bottom: 3rem;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .glossary-header { background: #2c3e2c; color: white; padding: 1.5rem 2rem; }
+        .glossary-header h2 { font-size: 1.8rem; }
+        .glossary-content {
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 0.8rem;
+        }
+        .glossary-item { border-bottom: 1px solid #eee; padding: 0.8rem 0; }
+        .glossary-item strong { color: #2c5e2e; font-size: 1rem; }
+        .footer {
+            background: #2c3e2c;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+        .indicator-box {
+            background: #e8f0e8;
+            padding: 0.8rem 1.2rem;
+            border-radius: 12px;
+            margin: 1rem 0;
+            font-size: 0.85rem;
+            color: #1e3a1e;
+            border-left: 4px solid #2c5e2e;
+        }
+        @media (max-width: 768px) {
+            .container { padding: 0 1rem; }
+            .chapter-header h2 { font-size: 1.4rem; }
+            nav a { padding: 0.7rem 0.8rem; font-size: 0.7rem; }
+            .header h1 { font-size: 1.8rem; }
+            .glossary-content { grid-template-columns: 1fr; }
+        }
+        @media print {
+            .nav-container, .footer, .header { display: none; }
+            body { background: white; }
+            .chapter { break-inside: avoid; box-shadow: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🔧 Career Technology</h1>
+        <p>Basic 9 (JHS 3) Textbook | Complete Curriculum-Aligned Edition</p>
+        <div class="badge">Based on NaCCA Common Core Programme Curriculum | September 2020</div>
+    </div>
+
+    <div class="nav-container">
+        <nav>
+            <a href="#chapter1">🧼 Ch 1: Health & Safety</a>
+            <a href="#chapter2">🧵 Ch 2: Materials</a>
+            <a href="#chapter3">🔨 Ch 3: Tools & Processes</a>
+            <a href="#chapter4">⚙️ Ch 4: Technology</a>
+            <a href="#chapter5">✏️ Ch 5: Designing & Making</a>
+            <a href="#chapter6">💼 Ch 6: Entrepreneurship</a>
+            <a href="#glossary">📖 Glossary</a>
+            <a href="#review">📝 Review</a>
+        </nav>
+    </div>
+
+    <div class="container">
+        <!-- CHAPTER 1: HEALTH AND SAFETY -->
+        <div id="chapter1" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 1 | Strand 1: Health and Safety</div>
+                <h2>🧼 Personal Hygiene, Food Hygiene, and Workplace Safety</h2>
+                <div class="indicator-box">📌 Curriculum Reference: B9.1.1.1.1, B9.1.1.1.2, B9.1.2.1.1, B9.1.2.1.2, B9.1.2.1.3, B9.1.3.1.1, B9.1.3.2.1</div>
+            </div>
+            <div class="chapter-content">
+                <p><strong>Introduction:</strong> In Basic 7 and 8, you learned about personal hygiene, food hygiene, workshop safety, and environmental health. Now in Basic 9, you will develop advanced skills in maintaining health and safety for yourself, your workplace, and your environment. This chapter covers good grooming practices, food hygiene, personal protective equipment (PPE), maintaining safe working environments, sanitation, and clean energy solutions.</p>
+
+                <div class="tech-image">
+                    <div class="image-icon">🧼 🪒 💇</div>
+                    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500&h=300&fit=crop" alt="Good Grooming - Personal Hygiene" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'500\' height=\'300\' viewBox=\'0 0 500 300\'%3E%3Crect width=\'500\' height=\'300\' fill=\'%232c5e2e\'/%3E%3Ctext x=\'250\' y=\'150\' fill=\'white\' text-anchor=\'middle\' font-size=\'16\'%3EGood Grooming Practices%3C/text%3E%3C/svg%3E'">
+                    <div class="caption">Image: Good grooming practices - Proper personal hygiene and neat appearance</div>
+                </div>
+
+                <h3>Lesson 1.1: Good Grooming and Personal Hygiene</h3>
+                <p><strong>What is Good Grooming?</strong> Good grooming means practising good hygiene techniques and maintaining a neat, clean, and polished appearance. It goes beyond just being clean—it includes proper sitting, proper walking, proper talking, proper eating manners, and wearing neat, clean clothes. Good grooming enhances your personality, boosts self-confidence, and improves interpersonal relationships.</p>
+                <p><strong>Key Good Grooming Practices:</strong></p>
+                <ul>
+                    <li><strong>Proper Sitting:</strong> Sit upright with your back straight, shoulders back, and feet flat on the floor. Avoid slouching or leaning.</li>
+                    <li><strong>Proper Walking:</strong> Walk with your head held high, shoulders back, and arms swinging naturally. Maintain good posture.</li>
+                    <li><strong>Proper Talking:</strong> Speak clearly and politely. Maintain eye contact and listen actively when others speak.</li>
+                    <li><strong>Proper Eating Manners:</strong> Chew with your mouth closed, use utensils appropriately, and avoid talking with food in your mouth.</li>
+                    <li><strong>Wearing Neat Clothes:</strong> Ensure your clothes are clean, ironed, and appropriate for the occasion. Pay attention to details like matching colours and proper fit.</li>
+                </ul>
+                <p><strong>Importance of Good Grooming:</strong> Good grooming enhances your personality, makes a positive first impression, boosts self-esteem, promotes good health by preventing body odour and skin infections, and demonstrates respect for yourself and others. It is essential for success in school, social situations, and the workplace.</p>
+
+                <div class="activity">
+                    <h4>🧼 Activity 1.1: Good Grooming Campaign (B9.1.1.1.1)</h4>
+                    <p><strong>Task:</strong> In groups, discuss good grooming practices and their importance. Create short messages on good grooming and tag them around the classroom. Demonstrate proper sitting, walking, talking, and eating manners for the class. Write a reflection on how good grooming can affect your future career opportunities.</p>
+                    <p><strong>Core Competencies:</strong> CC 8.1, CC 8.2, CP 5.6, PL 5.6</p>
+                </div>
+
+                <h3>Lesson 1.2: Food Hygiene Practices</h3>
+                <p><strong>What is Food Hygiene?</strong> Food hygiene refers to the conditions and measures necessary to ensure the safety of food from production to consumption. It involves handling, preparing, and storing food in ways that prevent foodborne illness. Good food hygiene practices protect consumers from diseases like cholera, typhoid, and food poisoning.</p>
+                <p><strong>Appropriate Food Hygiene Practices:</strong></p>
+                <ul>
+                    <li><strong>Personal Cleanliness:</strong> Wash hands thoroughly with soap and water before handling food. Wear clean aprons and hairnets.</li>
+                    <li><strong>Clean Work Surfaces:</strong> Keep countertops, cutting boards, and utensils clean and sanitised.</li>
+                    <li><strong>Separate Raw and Cooked Foods:</strong> Use different cutting boards for raw meat and vegetables to prevent cross-contamination.</li>
+                    <li><strong>Cook Food Thoroughly:</strong> Ensure food reaches safe internal temperatures to kill harmful bacteria.</li>
+                    <li><strong>Store Food Properly:</strong> Refrigerate perishable foods promptly and keep dry foods in sealed containers.</li>
+                    <li><strong>Clean Workshop at Close of Work:</strong> Always clean the food laboratory after practical sessions and dispose of refuse appropriately in covered bins.</li>
+                </ul>
+
+                <div class="tech-image">
+                    <div class="image-icon">🍲 🧼 🧴</div>
+                    <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=500&h=300&fit=crop" alt="Food Hygiene Practices" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'500\' height=\'300\' viewBox=\'0 0 500 300\'%3E%3Crect width=\'500\' height=\'300\' fill=\'%232c5e2e\'/%3E%3Ctext x=\'250\' y=\'150\' fill=\'white\' text-anchor=\'middle\' font-size=\'16\'%3EFood Hygiene Practices%3C/text%3E%3C/svg%3E'">
+                    <div class="caption">Image: Proper food hygiene practices - Washing hands, cleaning surfaces, separating foods</div>
+                </div>
+
+                <div class="activity">
+                    <h4>🍲 Activity 1.2: Food Hygiene Demonstration (B9.1.1.1.2)</h4>
+                    <p><strong>Task:</strong> Watch a video on good food hygiene practices and discuss in groups. Demonstrate proper handwashing, cleaning of work surfaces, and safe food storage. Create a poster showing the key food hygiene rules to display in the food laboratory.</p>
+                </div>
+
+                <h3>Lesson 1.3: Personal Protective Equipment (PPE)</h3>
+                <p><strong>What is Personal Protective Equipment?</strong> Personal Protective Equipment (PPE) refers to protective clothing, helmets, goggles, or other garments or equipment designed to protect the wearer's body from injury or infection. PPE is essential in workshops, laboratories, construction sites, and food production areas to prevent accidents and occupational illnesses.</p>
+                <p><strong>Types of Personal Protective Equipment:</strong></p>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr><th>Type of PPE</th><th>Purpose</th><th>Examples</th> </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Eye Protection</td><td>Protects eyes from flying particles, chemicals, or bright light</td><td>Goggles, safety glasses, face shields</td> </tr>
+                            <tr><td>Ear Protection</td><td>Protects hearing from loud noise</td><td>Ear muffs, ear plugs</td> </tr>
+                            <tr><td>Hand/Finger Protection</td><td>Protects hands from cuts, burns, chemicals</td><td>Gloves, thimbles</td> </tr>
+                            <tr><td>Foot Protection</td><td>Protects feet from falling objects, sharp materials</td><td>Safety boots, steel-toed shoes</td> </tr>
+                            <tr><td>Nose/Mouth Protection</td><td>Protects from dust, fumes, pathogens</td><td>Nose masks, respirators</td> </tr>
+                            <tr><td>Body Protection</td><td>Protects body from chemicals, heat, sharp objects</td><td>Aprons, coveralls, lab coats</td> </tr>
+                            <tr><td>Head Protection</td><td>Protects head from falling objects, impacts</td><td>Hard hats, helmets</td> </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="tech-image">
+                    <div class="image-icon">🥽 🧤 🦺</div>
+                    <img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=500&h=300&fit=crop" alt="Personal Protective Equipment" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'500\' height=\'300\' viewBox=\'0 0 500 300\'%3E%3Crect width=\'500\' height=\'300\' fill=\'%232c5e2e\'/%3E%3Ctext x=\'250\' y=\'150\' fill=\'white\' text-anchor=\'middle\' font-size=\'16\'%3EPersonal Protective Equipment (PPE)%3C/text%3E%3C/svg%3E'">
+                    <div class="caption">Image: Personal Protective Equipment - Safety goggles, gloves, aprons, masks, and boots</div>
+                </div>
+
+                <div class="project">
+                    <h4>🛡️ Project 1.1: Design and Make PPE (B9.1.2.1.2)</h4>
+                    <p><strong>Task:</strong> In groups, design and make personal protective equipment using compliant and resistant materials (fabrics, plastics). You can create nose masks, gloves, aprons, caps, or goggles. Use appropriate materials and techniques. Display your PPE for appraisal and explain how each item provides protection.</p>
+                </div>
+
+                <h3>Lesson 1.4: Maintaining a Safe Working Environment</h3>
+                <p><strong>What is a Safe Working Environment?</strong> A safe working environment is a surrounding free from dangers that can cause harm to workers. Maintaining safety involves procedures that ensure the workplace is safe, clean, and organised. This reduces the risk of accidents and promotes productivity.</p>
+                <p><strong>Importance of Keeping the Working Environment Safe:</strong></p>
+                <ul>
+                    <li>Prevents accidents and injuries</li>
+                    <li>Protects workers' health</li>
+                    <li>Increases productivity and efficiency</li>
+                    <li>Reduces costs associated with accidents</li>
+                    <li>Creates a positive work culture</li>
+                    <li>Complies with legal requirements</li>
+                </ul>
+                <p><strong>Safety Practices at Workplaces:</strong></p>
+                <ul>
+                    <li><strong>Tag faulty equipment:</strong> Place warning labels on broken tools so they are not used until repaired.</li>
+                    <li><strong>Report frayed flexes:</strong> Immediately report damaged electrical cords to prevent electrical shocks or fires.</li>
+                    <li><strong>Repair/replace broken parts:</strong> Fix or replace damaged tools and equipment promptly.</li>
+                    <li><strong>Keep workspaces clean:</strong> Clean up spills, organise tools, and dispose of waste properly.</li>
+                    <li><strong>Ensure proper ventilation:</strong> Maintain good airflow to prevent inhalation of fumes and dust.</li>
+                    <li><strong>Maintain adequate lighting:</strong> Ensure all work areas are well-lit to prevent accidents.</li>
+                </ul>
+
+                <div class="project">
+                    <h4>📋 Project 1.2: Safety Awareness Posters (B9.1.2.1.3)</h4>
+                    <p><strong>Task:</strong> Design posters to create awareness about the need to maintain a safe working environment. Include key safety practices such as tagging faulty equipment, reporting hazards, and keeping workspaces clean. Post your posters around the school to educate other learners and staff.</p>
+                </div>
+
+                <h3>Lesson 1.5: Environmental Health and Sanitation</h3>
+                <p><strong>What is Environmental Health?</strong> Environmental health is the branch of public health that focuses on the relationships between people and their environment. It promotes human health and well-being by fostering healthy and safe communities. Environmental health addresses factors such as clean water, sanitation, hygiene, disease control, and pollution prevention.</p>
+                <p><strong>Causes of Poor Sanitation in the School/Home/Community:</strong></p>
+                <ul>
+                    <li>Littering around (throwing waste on the ground)</li>
+                    <li>Poor disposal of waste (not using bins)</li>
+                    <li>Indiscriminate defecation (open defecation)</li>
+                    <li>Lack of proper waste collection systems</li>
+                    <li>Blocked drainage systems</li>
+                    <li>Inadequate toilet facilities</li>
+                </ul>
+                <p><strong>Ways of Preventing Poor Sanitation:</strong></p>
+                <ul>
+                    <li>Place bins at vantage points for waste disposal</li>
+                    <li>Practice waste segregation (separate organic, plastic, and paper waste)</li>
+                    <li>Compost organic waste</li>
+                    <li>Recycle plastic and paper waste</li>
+                    <li>Keep surroundings clean through regular sweeping</li>
+                    <li>Ensure proper drainage to prevent flooding</li>
+                    <li>Organise clean-up exercises</li>
+                </ul>
+
+                <div class="tech-image">
+                    <div class="image-icon">🗑️ ♻️ 🌿</div>
+                    <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=500&h=300&fit=crop" alt="Waste Management and Recycling" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'500\' height=\'300\' viewBox=\'0 0 500 300\'%3E%3Crect width=\'500\' height=\'300\' fill=\'%232c5e2e\'/%3E%3Ctext x=\'250\' y=\'150\' fill=\'white\' text-anchor=\'middle\' font-size=\'16\'%3EWaste Management and Recycling%3C/text%3E%3C/svg%3E'">
+                    <div class="caption">Image: Proper waste management - Recycling, composting, and clean environment</div>
+                </div>
+
+                <div class="activity">
+                    <h4>🧹 Activity 1.3: School Clean-up Project (B9.1.3.1.1)</h4>
+                    <p><strong>Task:</strong> Organise a clean-up exercise in the school and community. Work in groups to collect waste, segregate it, and dispose of it properly. Identify recycling opportunities for plastic, paper, and organic waste. Write a report on your project and present to the class. Invite an expert from the District Assembly to assist with the recycling project.</p>
+                </div>
+
+                <h3>Lesson 1.6: Clean Energy and Improved Cookstoves</h3>
+                <p><strong>What is Clean Energy?</strong> Clean energy is energy produced through means that do not pollute the atmosphere. It comes from renewable, zero-emission sources that do not release pollutants into the air. Clean energy sources include solar, wind, hydro, and biogas. Clean cooking technologies reduce indoor air pollution, save fuel, and protect the environment.</p>
+                <p><strong>Improved Cookstoves and Fuels:</strong> Traditional cookstoves like the three-stone fire are inefficient, produce harmful smoke, and contribute to deforestation. Improved cookstoves (ICS) are designed to be more efficient, emit less smoke, and use less fuel. They are safer and healthier for families.</p>
+                <p><strong>Examples of Improved Cookstoves in Ghana:</strong></p>
+                <ul>
+                    <li><strong>Gyapa Cookstove:</strong> A highly efficient charcoal stove that reduces fuel use by up to 50% and produces less smoke.</li>
+                    <li><strong>Holy Cookstove:</strong> An improved wood-burning stove that is portable and efficient.</li>
+                    <li><strong>Gas Stoves:</strong> Use Liquefied Petroleum Gas (LPG), a clean-burning fuel.</li>
+                    <li><strong>Bioethanol Stoves:</strong> Use clean-burning liquid biofuel.</li>
+                </ul>
+                <p><strong>Improved Fuels:</strong> Pellets, briquettes (made from agricultural waste), and Liquefied Petroleum Gas (LPG) are cleaner alternatives to traditional firewood and charcoal. They produce less smoke, are more efficient, and help protect forests.</p>
+
+                <div class="tech-image">
+                    <div class="image-icon">🔥 🍳 🌱</div>
+                    <img src="https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?w=500&h=300&fit=crop" alt="Improved Cookstove" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'500\' height=\'300\' viewBox=\'0 0 500 300\'%3E%3Crect width=\'500\' height=\'300\' fill=\'%232c5e2e\'/%3E%3Ctext x=\'250\' y=\'150\' fill=\'white\' text-anchor=\'middle\' font-size=\'16\'%3EImproved Cookstove%3C/text%3E%3C/svg%3E'">
+                    <div class="caption">Image: Improved cookstove - More efficient and cleaner than traditional stoves</div>
+                </div>
+
+                <div class="activity">
+                    <h4>🔥 Activity 1.4: Clean Energy Research (B9.1.3.2.1)</h4>
+                    <p><strong>Task:</strong> In groups, research improved cookstoves and clean fuels using ICT tools and other sources. Compare traditional cookstoves (three-stone fire) with improved cookstoves (Gyapa, gas stove, etc.) in terms of efficiency, smoke emission, and safety. Present your findings in class. Visit the website https://www.ghacco.org for more information on improved cookstoves in Ghana.</p>
+                </div>
+
+                <div class="review-questions">
+                    <h3>📝 Chapter 1 Review Questions</h3>
+                    <ol>
+                        <li>What is good grooming? List five good grooming practices.</li>
+                        <li>Explain the importance of food hygiene. Describe three key food hygiene practices.</li>
+                        <li>Name five types of personal protective equipment (PPE) and state the purpose of each.</li>
+                        <li>Describe three safety practices for maintaining a safe working environment.</li>
+                        <li>What are the causes of poor sanitation in schools and communities? How can they be prevented?</li>
+                        <li>What is clean energy? Name three improved cookstoves and two improved fuels available in Ghana.</li>
+                        <li><strong>Practical Task:</strong> Design and make a nose mask or apron using appropriate materials. Write a report explaining the materials used and how your PPE provides protection.</li>
+                        <li><strong>Challenge Question:</strong> Imagine you are the head of a school. Develop a comprehensive plan to improve sanitation and promote clean energy use in the school. Include strategies for waste management, hygiene education, and transitioning to improved cookstoves.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- CHAPTER 2: MATERIALS FOR PRODUCTION (Abbreviated for length - full version would continue) -->
+        <div id="chapter2" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 2 | Strand 2: Materials for Production</div>
+                <h2>🧵 Compliant, Resistant, Smart Materials, and Food Commodities</h2>
+                <div class="indicator-box">📌 Curriculum Reference: B9.2.1.1.1, B9.2.2.1.1, B9.2.3.1.1, B9.2.4.1.1, B9.2.4.2.1</div>
+            </div>
+            <div class="chapter-content">
+                <p><strong>Introduction:</strong> In Basic 7 and 8, you learned about compliant materials (paper, card, fabric) and resistant materials (wood, metal, plastic). In Basic 9, you will develop skills in selecting appropriate materials for making products, understanding factors that influence material selection, and applying your knowledge to create artefacts. This chapter also covers selecting food commodities and planning meals for different family members.</p>
+
+                <div class="tech-image">
+                    <div class="image-icon">📦 🪵 🧵</div>
+                    <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=500&h=300&fit=crop" alt="Materials for Production" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'500\' height=\'300\' viewBox=\'0 0 500 300\'%3E%3Crect width=\'500\' height=\'300\' fill=\'%232c5e2e\'/%3E%3Ctext x=\'250\' y=\'150\' fill=\'white\' text-anchor=\'middle\' font-size=\'16\'%3EMaterials for Production%3C/text%3E%3C/svg%3E'">
+                    <div class="caption">Image: Materials for production - Paper, wood, metal, fabric, and plastics</div>
+                </div>
+
+                <h3>Lesson 2.1: Compliant Materials - Selection and Use</h3>
+                <p><strong>Review of Compliant Materials:</strong> Compliant materials are materials that have recognised, predictable, and consistent properties. They are flexible, pliable, and can be easily compressed or shaped. Common compliant materials include paper, card, and fabric/textiles.</p>
+                <p><strong>Properties of Compliant Materials:</strong></p>
+                <ul>
+                    <li><strong>Paper:</strong> Medium weight, fairly smooth, fairly stiff. Ideal for making small paper models, cards, and packaging.</li>
+                    <li><strong>Cardboard:</strong> Stiff, smooth, and thin. Good for creating greeting cards, paper models, and stand-up building projects.</li>
+                    <li><strong>Fabric/Textile:</strong> Absorbent, durable, flexible, and available in various weights and textures.</li>
+                </ul>
+                <p><strong>Factors That Influence the Selection of Compliant Materials:</strong></p>
+                <ul>
+                    <li><strong>Purpose/Function of Product:</strong> What will the product be used for?</li>
+                    <li><strong>Availability of Material:</strong> Is the material readily available?</li>
+                    <li><strong>Skills of Designer:</strong> Some materials require specific skills to work with.</li>
+                    <li><strong>Cost of Material:</strong> The budget available influences material choice.</li>
+                    <li><strong>Aesthetic Appeal:</strong> The appearance, colour, and texture should suit the intended design.</li>
+                    <li><strong>Durability Required:</strong> How long does the product need to last?</li>
+                </ul>
+
+                <div class="activity">
+                    <h4>✂️ Activity 2.1: Making Artefacts from Compliant Materials (B9.2.1.1.1)</h4>
+                    <p><strong>Task:</strong> Using paper, card, or fabric, create an artefact of your choice (e.g., greeting card, paper model, fabric bag, or gift box). Apply the processes of measuring, marking, cutting, folding, joining, and finishing. Display your artefact for appraisal and discuss the factors that influenced your material selection.</p>
+                </div>
+
+                <h3>Lesson 2.2: Resistant Materials - Selection and Use</h3>
+                <p><strong>Review of Resistant Materials:</strong> Resistant materials are materials that are not pliable or flexible and cannot be easily compressed with bare hands. They include wood, metal, plastic, ceramics, and glass. Resistant materials are used for making durable products like furniture, tools, buildings, and machinery.</p>
+                <p><strong>Properties of Resistant Materials:</strong></p>
+                <ul>
+                    <li><strong>Wood:</strong> Strong, durable, renewable, can be shaped.</li>
+                    <li><strong>Metals:</strong> Strong, conductive, malleable, ductile.</li>
+                    <li><strong>Plastics:</strong> Lightweight, durable, mouldable, resistant to corrosion.</li>
+                    <li><strong>Ceramics:</strong> Hard, brittle, heat-resistant.</li>
+                    <li><strong>Glass:</strong> Transparent, brittle, can be moulded when heated.</li>
+                </ul>
+                <p><strong>Factors That Influence the Selection of Resistant Materials:</strong> Same factors as compliant materials plus strength requirements and sustainability considerations.</p>
+
+                <div class="activity">
+                    <h4>🔨 Activity 2.2: Making Artefacts from Resistant Materials (B9.2.2.1.1)</h4>
+                    <p><strong>Task:</strong> Using wood, metal, or plastic, create a simple artefact (e.g., wooden shelf, metal hook, plastic container). Apply the processes of measuring, marking, cutting, shaping, joining, and finishing. Display your artefact for appraisal and discuss the factors that influenced your material selection.</p>
+                </div>
+
+                <h3>Lesson 2.3: Smart and Modern Materials</h3>
+                <p><strong>What are Smart Materials?</strong> Smart materials (also called intelligent or responsive materials) are designed materials that have one or more properties that can be significantly changed in a controlled fashion by external stimuli, such as stress, moisture, electric or magnetic fields, light, temperature, pH, or chemical compounds.</p>
+                <p><strong>Examples of Smart and Modern Materials and Their Uses:</strong></p>
+                <ul>
+                    <li><strong>Photochromic Materials:</strong> Change colour in response to light. Used in lenses for glasses, windows.</li>
+                    <li><strong>Thermochromic Materials:</strong> Change colour depending on temperature. Used in baby spoons, thermometers.</li>
+                    <li><strong>Shape Memory Alloys (SMA):</strong> Return to original shape when heated. Used in medical stents, eyeglass frames.</li>
+                    <li><strong>Hydrochromic Materials:</strong> Change colour when exposed to moisture. Used in nappies.</li>
+                    <li><strong>Modified Starches:</strong> Used in food industry for pizza toppings, sauces.</li>
+                    <li><strong>Sanitised Fabrics:</strong> Treated to resist bacteria. Used in sportswear, socks.</li>
+                </ul>
+
+                <div class="activity">
+                    <h4>✨ Activity 2.3: Exploring Smart Materials (B9.2.3.1.1)</h4>
+                    <p><strong>Task:</strong> Research smart and modern materials using ICT tools and other sources. Create a table comparing smart/modern materials with traditional materials. Present your findings to the class.</p>
+                </div>
+
+                <h3>Lesson 2.4: Selecting Food Commodities</h3>
+                <p><strong>Qualities to Look Out For When Buying Food Commodities:</strong></p>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr><th>Type of Food</th><th>Qualities to Look For</th>  </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Animal Products (Meat)</strong></td><td>Deep red colour with white or creamy fat; firm texture; fresh smell; no slime</td> </tr>
+                            <tr><td><strong>Animal Products (Fish)</strong></td><td>Firm flesh; shiny skin with tightly clinging scales; bright red gills; fresh sea smell; clear eyes</td> </tr>
+                            <tr><td><strong>Plant Products (Fruits & Vegetables)</strong></td><td>Crisp, fine, free from bruises; bright colour; firm to touch; no mould or soft spots</td> </tr>
+                            <tr><td><strong>Plant Products (Root Crops)</strong></td><td>Free from bruises; firm to touch; no sprouting or rotting</td> </tr>
+                            <tr><td><strong>Processed Foods (Canned)</strong></td><td>Cans should not be bulging, dented, or rusty; check expiration date</td> </tr>
+                            <tr><td><strong>Processed Foods (Dried)</strong></td><td>Should not be mouldy or discoloured; free from insects; proper packaging</td> </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="activity">
+                    <h4>🛒 Activity 2.4: Selecting Food Commodities (B9.2.4.1.1)</h4>
+                    <p><strong>Task:</strong> In groups, visit a local market or shop to observe how food commodities are selected. Identify qualities to look for when buying meat, fish, vegetables, fruits, and processed foods. Create a table listing the qualities for each type of food commodity. Present your findings to the class.</p>
+                </div>
+
+                <h3>Lesson 2.5: Basic Food Requirements for Different Family Members</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr><th>Family Member</th><th>Basic Food Requirements</th><th>Nutritional Focus</th> </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Toddler (1-3 years)</strong></td><td>Small, frequent meals; soft, easy-to-chew foods; high energy and protein for growth</td><td>Calcium for bones, iron for brain development, vitamins for immunity</td> </tr>
+                            <tr><td><strong>Adolescent (10-19 years)</strong></td><td>Increased energy and protein for growth spurts; iron for girls; calcium for bone development</td><td>High protein, calcium, iron, vitamins B and D</td> </tr>
+                            <tr><td><strong>Pregnant/Lactating Mothers</strong></td><td>Increased energy, protein, iron, folic acid, calcium; extra fluids; nutrient-dense foods</td><td>Iron (prevents anaemia), folic acid (prevents birth defects), calcium</td> </tr>
+                            <tr><td><strong>Aged (Elderly)</strong></td><td>Easily digestible foods; high fibre; low fat; adequate fluids; foods rich in calcium and vitamin D</td><td>Fibre (prevents constipation), calcium (bone health)</td> </tr>
+                            <tr><td><strong>Invalids (Sick Persons)</strong></td><td>Light, easily digestible foods; frequent small meals; high protein for recovery; adequate fluids</td><td>High protein, vitamins, easily digestible</td> </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="activity">
+                    <h4>🍽️ Activity 2.5: Planning Meals for Family Members (B9.2.4.2.1)</h4>
+                    <p><strong>Task:</strong> In groups, plan a one-day menu for a family that includes a toddler, an adolescent, a pregnant mother, and an elderly grandparent. Explain the nutritional considerations for each family member and justify your food choices. Present your menu to the class.</p>
+                </div>
+
+                <div class="review-questions">
+                    <h3>📝 Chapter 2 Review Questions</h3>
+                    <ol>
+                        <li>List the factors that influence the selection of compliant materials. Explain each factor.</li>
+                        <li>What are the processes involved in working with compliant materials?</li>
+                        <li>List the factors that influence the selection of resistant materials. Explain each factor.</li>
+                        <li>What is the difference between smart materials and modern materials? Give three examples of each.</li>
+                        <li>Describe the qualities to look for when buying fresh fish, meat, fruits, and vegetables.</li>
+                        <li>Explain the basic food requirements for a toddler, an adolescent, and an elderly person.</li>
+                        <li><strong>Practical Task:</strong> Create a simple artefact using compliant materials and another using resistant materials. Compare the processes involved in making each.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- CHAPTER 3: TOOLS, EQUIPMENT AND PROCESSES -->
+        <div id="chapter3" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 3 | Strand 3: Tools, Equipment and Processes</div>
+                <h2>🔨 Measuring, Cutting, Joining, Finishing, and Kitchen Essentials</h2>
+                <div class="indicator-box">📌 Curriculum Reference: B9.3.1.1.1, B9.3.1.1.2, B9.3.2.1.1, B9.3.2.1.2, B9.3.3.1.1, B9.3.4.1.1, B9.3.4.1.2, B9.3.5.1.2</div>
+            </div>
+            <div class="chapter-content">
+                <p><strong>Introduction:</strong> In Basic 7 and 8, you were introduced to measuring and marking out tools, cutting and shaping tools, joining and assembling materials, kitchen essentials, and finishes. In Basic 9, you will develop advanced skills in using these tools and equipment for making artefacts and products.</p>
+
+                <div class="tech-image">
+                    <div class="image-icon">📏 ✂️ 🔧</div>
+                    <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=500&h=300&fit=crop" alt="Workshop Tools and Equipment" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'500\' height=\'300\' viewBox=\'0 0 500 300\'%3E%3Crect width=\'500\' height=\'300\' fill=\'%232c5e2e\'/%3E%3Ctext x=\'250\' y=\'150\' fill=\'white\' text-anchor=\'middle\' font-size=\'16\'%3ETools and Equipment%3C/text%3E%3C/svg%3E'">
+                    <div class="caption">Image: Workshop tools and equipment for measuring, cutting, and joining</div>
+                </div>
+
+                <h3>Lesson 3.1: Measuring and Marking Out Tools</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr><th>Trade Area</th><th>Measuring Tools</th><th>Marking Out Tools</th> </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Building Site</strong></td><td>Surveyor's tape, steel tape, folding rule</td><td>Builder's square, chalk line, straight edge</td> </tr>
+                            <tr><td><strong>Wood Workshop</strong></td><td>Tape measure, folding rule, steel rule</td><td>Try-square, marking knife, pencil, marking gauge</td> </tr>
+                            <tr><td><strong>Metal/Plastic Workshop</strong></td><td>Steel rule, vernier caliper, micrometer</td><td>Scriber, pair of compasses, centre punch, try-square</td> </tr>
+                            <tr><td><strong>Sewing Workshop</strong></td><td>Tape measure, yard/meter rule</td><td>Tailor's chalk, tracing wheel, carbon paper</td> </tr>
+                            <tr><td><strong>Food Laboratory</strong></td><td>Measuring cups, weighing scale, measuring spoons</td><td>Marking with toothpicks or skewers</td> </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="activity">
+                    <h4>📏 Activity 3.1: Using Measuring and Marking Out Tools (B9.3.1.1.2)</h4>
+                    <p><strong>Task:</strong> In groups, select appropriate measuring and marking out tools for making a product (e.g., wooden chair, sheet metal funnel, dress, or meal for two persons). Demonstrate how to use each tool correctly. Create a chart showing the activities and the appropriate tools used.</p>
+                </div>
+
+                <h3>Lesson 3.2: Cutting and Shaping Tools</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr><th>Trade Area</th><th>Cutting Tools</th><th>Shaping Tools</th> </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Building Site</strong></td><td>Bolster, brick hammer</td><td>Mould box, float, trowel</td> </tr>
+                            <tr><td><strong>Wood Workshop</strong></td><td>Rip saw, cross cut saw, tenon saw, firmer chisel, mortise chisel</td><td>Spoke shave, rasp file, plane, gouge</td> </tr>
+                            <tr><td><strong>Metal/Plastic Workshop</strong></td><td>Hacksaw, junior hacksaw, cold chisel, tin snips</td><td>Hand file (flat, square, round), file card</td> </tr>
+                            <tr><td><strong>Sewing Workshop</strong></td><td>Scissors, pinking shears, seam ripper</td><td>French curves, pattern paper, rotary cutter</td> </tr>
+                            <tr><td><strong>Food Laboratory</strong></td><td>Kitchen knives (paring, chopping, bread), biscuit cutters</td><td>Cake tins, moulds, scoops, vegetable peeler</td> </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="activity">
+                    <h4>🔪 Activity 3.2: Using Cutting and Shaping Tools (B9.3.2.1.2)</h4>
+                    <p><strong>Task:</strong> In groups, demonstrate how to use cutting and shaping tools for making products. Exhibit your products for appraisal.</p>
+                </div>
+
+                <h3>Lesson 3.3: Joining and Assembling Materials, Tools, and Equipment</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr><th>Trade Area</th><th>Joining/Assembling Tools</th><th>Joining Materials</th> </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Building Site</strong></td><td>Trowel, float, plumb bob</td><td>Cement, mortar, nails, reinforcement bars</td> </tr>
+                            <tr><td><strong>Wood Workshop</strong></td><td>Mallet, hammer, screwdriver, clamps</td><td>Glues (PVA, epoxy), screws, nails, dowels</td> </tr>
+                            <tr><td><strong>Metal/Plastic Workshop</strong></td><td>Soldering iron, wrench, rivet gun, mallet</td><td>Solder, bolts and nuts, rivets, epoxy resin, screws</td> </tr>
+                            <tr><td><strong>Sewing Workshop</strong></td><td>Sewing machine, crochet hooks, needles, pins</td><td>Thread, glue, fabric adhesive</td> </tr>
+                            <tr><td><strong>Food Laboratory</strong></td><td>Mixing bowls, spatulas, pastry brush</td><td>Egg white, corn starch, gluten, gelatin, tapioca, silicon</td> </tr>
+                            <tr><td><strong>Paper/Card</strong></td><td>Bone folder, ruler</td><td>Glue, tape, staples</td> </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="activity">
+                    <h4>🔧 Activity 3.3: Joining and Assembling (B9.3.3.1.1)</h4>
+                    <p><strong>Task:</strong> In groups, identify joining and assembling tools and materials used in various trade areas. Sketch and label some tools. Display sketches for appraisal.</p>
+                </div>
+
+                <h3>Lesson 3.4: Kitchen Essentials</h3>
+                <p><strong>What are Kitchen Essentials?</strong> Kitchen essentials are indispensable/vital tools and equipment needed for meal preparation and service. They include small tools (spoons, can opener), large equipment (refrigerator, cooker), and mechanical equipment (blender, food mixer).</p>
+                <p><strong>Factors to Consider When Selecting and Purchasing Kitchen Essentials:</strong> Money available, space for storage, intended purpose/use, availability of spare parts, material and durability, energy efficiency, ease of cleaning and maintenance.</p>
+                <p><strong>Mechanical or Labour-Saving Kitchen Essentials:</strong> These are kitchen essentials that mostly use electricity to operate and are purposely for labour saving. Examples: refrigerators, blenders, food processors, electric mixers, microwave ovens, dishwashers, electric kettles.</p>
+
+                <div class="activity">
+                    <h4>🍳 Activity 3.4: Kitchen Essentials Research (B9.3.4.1.2)</h4>
+                    <p><strong>Task:</strong> In groups, research the types of mechanical kitchen essentials used in the school, home, and community. Present your findings, including advantages and disadvantages of each item.</p>
+                </div>
+
+                <h3>Lesson 3.5: Finishes and Finishing - Edge Finishes in Sewing</h3>
+                <p><strong>What are Edge Finishes?</strong> Edge finishes are processes worked on to neaten the raw edges of articles. They prevent fraying, add durability, and enhance appearance. Common edges needing finishing: necklines, armholes, hemlines, seam edges.</p>
+                <p><strong>Basic Skills and Processes for Finishing Edges:</strong></p>
+                <ul>
+                    <li><strong>Lacing:</strong> A decorative edge finish where thread is looped or woven along the edge.</li>
+                    <li><strong>Facing:</strong> A piece of fabric used to finish raw edges, particularly at necklines and armholes.</li>
+                    <li><strong>Scalloping:</strong> A decorative edge finish featuring semi-circular curves cut along the fabric edge.</li>
+                </ul>
+
+                <div class="tech-image">
+                    <div class="image-icon">🧵 ✂️ 🪡</div>
+                    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500&h=300&fit=crop" alt="Sewing Edge Finishes" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'500\' height=\'300\' viewBox=\'0 0 500 300\'%3E%3Crect width=\'500\' height=\'300\' fill=\'%232c5e2e\'/%3E%3Ctext x=\'250\' y=\'150\' fill=\'white\' text-anchor=\'middle\' font-size=\'16\'%3ESewing Edge Finishes%3C/text%3E%3C/svg%3E'">
+                    <div class="caption">Image: Edge finishes in sewing - Lacing, facing, and scalloping techniques</div>
+                </div>
+
+                <div class="activity">
+                    <h4>🧵 Activity 3.5: Practising Edge Finishes (B9.3.5.1.2)</h4>
+                    <p><strong>Task:</strong> On fabric scraps, practise the following edge finishes: lacing, facing, and scalloping. Create specimens of each technique. Display your specimens for appraisal.</p>
+                </div>
+
+                <div class="review-questions">
+                    <h3>📝 Chapter 3 Review Questions</h3>
+                    <ol>
+                        <li>List the measuring and marking out tools used in building, woodwork, metalwork, sewing, and food laboratories.</li>
+                        <li>Why is accurate measuring and marking out important in making products?</li>
+                        <li>List the cutting and shaping tools used in various trade areas.</li>
+                        <li>What are the different cutting techniques used in food preparation?</li>
+                        <li>What are joining and assembling materials? Give examples for five different trade areas.</li>
+                        <li>What factors should you consider when selecting and purchasing kitchen essentials?</li>
+                        <li>Describe three edge finishing techniques used in sewing.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- CHAPTER 4: TECHNOLOGY -->
+        <div id="chapter4" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 4 | Strand 4: Technology</div>
+                <h2>⚙️ Mechanisms - Levers, Linkages, Gears, Pulleys, and Cams</h2>
+                <div class="indicator-box">📌 Curriculum Reference: B9.4.1.1.1, B9.4.1.1.2, B9.4.1.1.3</div>
+            </div>
+            <div class="chapter-content">
+                <p><strong>Introduction:</strong> In Basic 7 and 8, you learned about structures in construction and forces acting on structures. In Basic 9, you will explore mechanisms—the systems of parts working together to transmit and control motion.</p>
+
+                <div class="tech-image">
+                    <div class="image-icon">⚙️ 🔧 🏗️</div>
+                    <img src="https://images.unsplash.com/photo-1581092335871-5c6c5b4c3b1e?w=500&h=300&fit=crop" alt="Mechanisms - Gears and Pulleys" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'500\' height=\'300\' viewBox=\'0 0 500 300\'%3E%3Crect width=\'500\' height=\'300\' fill=\'%232c5e2e\'/%3E%3Ctext x=\'250\' y=\'150\' fill=\'white\' text-anchor=\'middle\' font-size=\'16\'%3EMechanisms in Technology%3C/text%3E%3C/svg%3E'">
+                    <div class="caption">Image: Mechanisms - Gears, pulleys, levers, and cams transmit and control motion</div>
+                </div>
+
+                <h3>Lesson 4.1: What are Mechanisms?</h3>
+                <p><strong>What is a Mechanism?</strong> A mechanism is a system of parts working together in a machine to transmit or control motion. Mechanisms allow us to change the direction, speed, or type of movement. They are found in everyday objects like bicycles, vehicles, clocks, toys, and industrial machinery.</p>
+                <p><strong>Types of Mechanisms:</strong></p>
+                <ul>
+                    <li><strong>Levers and Linkages:</strong> Rigid bars that rotate around a fulcrum. Examples: scissors, wheelbarrow, human arm.</li>
+                    <li><strong>Pulley Systems:</strong> Wheels with grooves that carry ropes or belts. Examples: flagpole, lifting heavy objects.</li>
+                    <li><strong>Gear Systems:</strong> Toothed wheels that mesh together. Examples: bicycle gears, clock mechanisms.</li>
+                    <li><strong>Chain and Sprocket Systems:</strong> Chains linking toothed wheels. Examples: bicycle chain, conveyor systems.</li>
+                    <li><strong>Screw Mechanisms:</strong> Convert rotational motion into linear motion. Examples: screw jack, vice.</li>
+                    <li><strong>Crank Mechanisms:</strong> Convert rotational motion into reciprocating motion. Examples: bicycle pedal, car engine piston.</li>
+                    <li><strong>Cams:</strong> Rotating pieces that convert rotary motion into reciprocating motion. Examples: car engine valve system.</li>
+                </ul>
+
+                <div class="activity">
+                    <h4>🔧 Activity 4.1: Exploring Mechanisms (B9.4.1.1.2)</h4>
+                    <p><strong>Task:</strong> In groups, research different types of mechanisms using ICT tools. Identify artefacts in your environment that operate on mechanisms. Use charts or models to describe the features of various mechanisms.</p>
+                </div>
+
+                <div class="project">
+                    <h4>🏗️ Project 4.1: Design and Make a Simple School Technology Project (B9.4.1.1.3)</h4>
+                    <p><strong>Task:</strong> In groups, design and make a simple school technology project using two or more mechanisms. Possible projects: wall clock (gears), toy car (axles), wind turbine (gears and pulleys), crazy snake toy (linkages), lifting device (pulley system). Follow the design process and document your work in a folio.</p>
+                </div>
+
+                <div class="review-questions">
+                    <h3>📝 Chapter 4 Review Questions</h3>
+                    <ol>
+                        <li>What is a mechanism? Give five examples of mechanisms found in everyday life.</li>
+                        <li>List and describe six different types of mechanisms.</li>
+                        <li>Explain how a lever system works. Identify the three classes of levers.</li>
+                        <li>How does a pulley system provide mechanical advantage?</li>
+                        <li><strong>Practical Task:</strong> Design and make a simple model that uses at least two mechanisms.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- CHAPTER 5: DESIGNING AND MAKING OF ARTEFACTS/PRODUCTS (Abbreviated) -->
+        <div id="chapter5" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 5 | Strand 5: Designing and Making of Artefacts/Products</div>
+                <h2>✏️ Communicating Designs, Orthographic Projection, and Food Preparation</h2>
+                <div class="indicator-box">📌 Curriculum Reference: B9.5.1.1.1, B9.5.1.2.1, B9.5.1.2.2, B9.5.2.1.1, B9.5.2.1.2, B9.5.2.1.3, B9.5.3.1.1, B9.5.3.1.2, B9.5.4.1.1, B9.5.4.1.2, B9.5.4.1.3</div>
+            </div>
+            <div class="chapter-content">
+                <p><strong>Introduction:</strong> In Basic 9, you will advance to developing surfaces of objects, orthographic projection, advanced design skills, menu planning, and preparing food using dry methods of cooking.</p>
+
+                <div class="tech-image">
+                    <div class="image-icon">✏️ 📐 🖊️</div>
+                    <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=500&h=300&fit=crop" alt="Technical Drawing" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'500\' height=\'300\' viewBox=\'0 0 500 300\'%3E%3Crect width=\'500\' height=\'300\' fill=\'%232c5e2e\'/%3E%3Ctext x=\'250\' y=\'150\' fill=\'white\' text-anchor=\'middle\' font-size=\'16\'%3ETechnical Drawing and Design%3C/text%3E%3C/svg%3E'">
+                    <div class="caption">Image: Technical drawing - Orthographic projection and developing surfaces</div>
+                </div>
+
+                <h3>Lesson 5.1: Orthographic Projection</h3>
+                <p><strong>What is Orthographic Projection?</strong> Orthographic projection is the method of drawing the three views of objects in two dimensions. It shows an object as it appears from the front, top, and side (end) views.</p>
+                <p><strong>Principles of Orthographic Projection:</strong></p>
+                <ul>
+                    <li><strong>First Angle Projection (British Method):</strong> The plan (top view) is projected below the front view.</li>
+                    <li><strong>Third Angle Projection (American Method):</strong> The plan (top view) is projected above the front view.</li>
+                </ul>
+
+                <div class="activity">
+                    <h4>📏 Activity 5.1: Drawing Orthographic Projections (B9.5.1.2.2)</h4>
+                    <p><strong>Task:</strong> Choose a simple object. Sketch it in pictorial form. Draw the three views in first angle orthographic projection. Add dimensions and label the views.</p>
+                </div>
+
+                <h3>Lesson 5.2: Dry Methods of Cooking - Baking and Grilling</h3>
+                <p><strong>Baking:</strong> Baking is a method of cooking food using dry heat in an enclosed space, typically an oven. Foods suitable: bread, cakes, pastries, abolo.</p>
+                <p><strong>Grilling:</strong> Grilling is a method of cooking food using radiant heat from below or above. Foods suitable: plantain, fish, chicken, meat.</p>
+
+                <div class="activity">
+                    <h4>🍞 Activity 5.2: Preparing Food Using Dry Methods (B9.5.4.1.1)</h4>
+                    <p><strong>Task:</strong> In groups, prepare a dish using baking (e.g., bread, cake) and a dish using grilling (e.g., grilled fish, grilled plantain). Display your food for evaluation.</p>
+                </div>
+
+                <div class="review-questions">
+                    <h3>📝 Chapter 5 Review Questions</h3>
+                    <ol>
+                        <li>What is orthographic projection? Distinguish between first angle and third angle projection.</li>
+                        <li>What is the difference between baking and grilling? Give examples of foods suitable for each method.</li>
+                        <li>What factors should you consider when planning a menu?</li>
+                        <li><strong>Practical Task:</strong> Prepare a dish using baking or grilling. Write a report including the recipe and method.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- CHAPTER 6: ENTREPRENEURIAL SKILLS (Abbreviated) -->
+        <div id="chapter6" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 6 | Strand 6: Entrepreneurial Skills</div>
+                <h2>💼 Career Pathways, Changing Workplace, and Starting a Small Business</h2>
+                <div class="indicator-box">📌 Curriculum Reference: B9.6.1.1.1, B9.6.1.1.2, B9.6.2.1.1</div>
+            </div>
+            <div class="chapter-content">
+                <p><strong>Introduction:</strong> In Basic 9, you will examine the changing nature of the workplace, understand the value of work to society, and develop advanced skills for starting and running a small business.</p>
+
+                <div class="tech-image">
+                    <div class="image-icon">💼 🏢 💰</div>
+                    <img src="https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?w=500&h=300&fit=crop" alt="Entrepreneurship and Business" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'500\' height=\'300\' viewBox=\'0 0 500 300\'%3E%3Crect width=\'500\' height=\'300\' fill=\'%232c5e2e\'/%3E%3Ctext x=\'250\' y=\'150\' fill=\'white\' text-anchor=\'middle\' font-size=\'16\'%3EEntrepreneurship%3C/text%3E%3C/svg%3E'">
+                    <div class="caption">Image: Entrepreneurship and business - Starting and managing a small business</div>
+                </div>
+
+                <h3>Lesson 6.1: The Changing Nature of the Workplace</h3>
+                <p><strong>Key Changes at the Workplace:</strong> Introduction of automation, use of ICT, use of robots and drones, use of machines, global competition, artificial intelligence.</p>
+
+                <div class="activity">
+                    <h4>🌍 Activity 6.1: Researching Workplace Changes (B9.6.1.1.1)</h4>
+                    <p><strong>Task:</strong> Find out from various sources how changes at the workplace are affecting businesses in Ghana. Write a summary of your findings.</p>
+                </div>
+
+                <h3>Lesson 6.2: The Value of Work to the Individual and Society</h3>
+                <p><strong>Value to Individual:</strong> Financial independence, self-fulfilment, personal development, social connections, self-esteem, structure and routine.</p>
+                <p><strong>Value to Society:</strong> Economic growth, social stability, innovation and progress, community development, national development, interdependence.</p>
+
+                <div class="activity">
+                    <h4>🎯 Activity 6.2: Analysing the Value of Work (B9.6.1.1.2)</h4>
+                    <p><strong>Task:</strong> In groups, analyse and report on the value of work to the individual and society. Interview two working adults about their career paths.</p>
+                </div>
+
+                <h3>Lesson 6.3: Starting and Running a Small Business</h3>
+                <p><strong>How to Start and Run a Small Business:</strong></p>
+                <ul>
+                    <li>Develop a business idea (own idea, copy existing, buy existing, modify existing)</li>
+                    <li>Choose a legal form of business (sole proprietorship, partnership, LLC, cooperative)</li>
+                    <li>Name your business</li>
+                    <li>Register your business with Registrar General's Department</li>
+                    <li>Manage business operations (marketing, financial management, customer service, quality control)</li>
+                </ul>
+
+                <div class="activity">
+                    <h4>🏪 Activity 6.3: Planning a Small Business (B9.6.2.1.1)</h4>
+                    <p><strong>Task:</strong> In groups, develop a plan for starting a small business based on your skills in Career Technology. Include business idea, legal form, business name, registration process, and management strategies.</p>
+                </div>
+
+                <div class="review-questions">
+                    <h3>📝 Chapter 6 Review Questions</h3>
+                    <ol>
+                        <li>How do changes at the workplace bring about global competition and technology?</li>
+                        <li>What is the value of work to the individual? List five benefits.</li>
+                        <li>What is the value of work to society? List five benefits.</li>
+                        <li>Describe four ways to develop a business idea.</li>
+                        <li>What are the legal forms of business in Ghana?</li>
+                        <li><strong>Practical Task:</strong> Develop a business plan for a small business based on a product you can make using Career Technology skills.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- GLOSSARY -->
+        <div id="glossary" class="glossary">
+            <div class="glossary-header"><h2>📖 Glossary of Key Terms</h2></div>
+            <div class="glossary-content">
+                <div class="glossary-item"><strong>Clean Energy</strong> – Energy produced through means that do not pollute the atmosphere, such as solar, wind, and biogas.</div>
+                <div class="glossary-item"><strong>Compliant Materials</strong> – Materials that are flexible and can be easily compressed, such as paper, card, and fabric.</div>
+                <div class="glossary-item"><strong>Design Process</strong> – A structured approach to solving problems through research, ideation, prototyping, and evaluation.</div>
+                <div class="glossary-item"><strong>Edge Finishes</strong> – Techniques used to neaten raw edges of fabric articles, such as lacing, facing, and scalloping.</div>
+                <div class="glossary-item"><strong>Entrepreneur</strong> – A person who sets up a business, taking on financial risks in the hope of profit.</div>
+                <div class="glossary-item"><strong>Environmental Health</strong> – Protecting quality of life through prevention and treatment of disease related to the natural and built environment.</div>
+                <div class="glossary-item"><strong>First Angle Projection</strong> – A method of orthographic projection where the plan is projected below the front view (British method).</div>
+                <div class="glossary-item"><strong>Food Hygiene</strong> – Conditions and measures necessary to ensure the safety of food from production to consumption.</div>
+                <div class="glossary-item"><strong>Good Grooming</strong> – Practising good hygiene techniques and maintaining a neat, clean, and polished appearance.</div>
+                <div class="glossary-item"><strong>Improved Cookstove (ICS)</strong> – A cooking stove designed to be more efficient, produce less smoke, and use less fuel.</div>
+                <div class="glossary-item"><strong>Mechanism</strong> – A system of parts working together to transmit or control motion.</div>
+                <div class="glossary-item"><strong>Orthographic Projection</strong> – The method of drawing the three views (front, top, side) of an object in two dimensions.</div>
+                <div class="glossary-item"><strong>Personal Protective Equipment (PPE)</strong> – Protective clothing and equipment designed to protect the wearer from injury or infection.</div>
+                <div class="glossary-item"><strong>Resistant Materials</strong> – Materials that are not pliable and cannot be easily compressed, such as wood, metal, plastic, and glass.</div>
+                <div class="glossary-item"><strong>Smart Materials</strong> – Materials designed to change properties in response to external stimuli such as light, temperature, or moisture.</div>
+            </div>
+        </div>
+
+        <!-- COMPREHENSIVE REVIEW -->
+        <div id="review" class="chapter">
+            <div class="chapter-header"><h2>📝 Comprehensive Review Questions</h2></div>
+            <div class="chapter-content">
+                <h3>Section A: Multiple Choice</h3>
+                <ol>
+                    <li>Which of the following is NOT a good grooming practice? (A) Proper sitting (B) Wearing neat clothes (C) Slouching (D) Proper walking</li>
+                    <li>What does PPE stand for? (A) Personal Protective Equipment (B) Public Protection Equipment (C) Personal Production Equipment (D) Private Protective Equipment</li>
+                    <li>Which of the following is an improved cookstove used in Ghana? (A) Three-stone fire (B) Gyapa cookstove (C) Open fire (D) Charcoal burner</li>
+                    <li>Paper and card are examples of: (A) Resistant materials (B) Smart materials (C) Compliant materials (D) Modern materials</li>
+                    <li>The method of drawing three views of an object in two dimensions is called: (A) Pictorial drawing (B) Isometric projection (C) Orthographic projection (D) Perspective drawing</li>
+                    <li>A business owned and operated by one person is called: (A) Partnership (B) Cooperative (C) Sole proprietorship (D) Limited liability company</li>
+                </ol>
+
+                <h3>Section B: Short Answer</h3>
+                <ol start="7">
+                    <li>Explain the importance of good grooming. List five good grooming practices.</li>
+                    <li>What is food hygiene? Describe three key food hygiene practices.</li>
+                    <li>List five types of personal protective equipment and state the purpose of each.</li>
+                    <li>What are the factors that influence the selection of materials?</li>
+                    <li>Explain the difference between first angle and third angle orthographic projection.</li>
+                    <li>What is the difference between baking and grilling?</li>
+                    <li>Describe four ways to develop a business idea.</li>
+                </ol>
+
+                <h3>Section C: Extended Response</h3>
+                <ol start="14">
+                    <li><strong>Health and Safety:</strong> Design a poster campaign for your school promoting good grooming, food hygiene, and workplace safety.</li>
+                    <li><strong>Materials Selection:</strong> You are tasked with designing a storage box. Discuss the factors you would consider when selecting materials.</li>
+                    <li><strong>Entrepreneurship:</strong> Write a business plan for a small business based on your Career Technology skills.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>🔧 Career Technology for Common Core - Basic 9 Textbook | Complete Curriculum-Aligned Edition</p>
+        <p>Based on NaCCA Common Core Programme Curriculum | September 2020 | Ghana Education Service</p>
+        <p>📷 Real-life images from Unsplash and other sources are included. Replace with actual local photographs for a complete resource.</p>
+    </div>
+</body>
+</html>

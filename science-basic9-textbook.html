@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<a href="/index.html">Home</a><br>
+<a href="webpage-101.html">Webpage 101</a><br>
+  <a href="computing-basic9.html">COMPUTING BASIC 9-STRAND 1</a><br>
+  <a href="/science-bs9.html">SCIENCE BASIC 9</a><br>
+  <a href="/science-basic9-textbook.html">SCIENCE BASIC 9-SIMPLIFIED</a><br>
+  <a href="/creative-arts-and-design-basic-9-textbook.html">CREATIVE ARTS AND DESIGN BASIC 9 -SIMPLIFIED</a><br>
+    <a href="/777.html">CAREER TECHNOLOGY BASIC 9</a><br>
+  <a href="/movie-hub.html">Movie Hub</a>
+  <br>
+ 
+<a href="/info-101.html">Info</a>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science for Common Core - Basic 9 Textbook</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            border-bottom: 4px solid #ffc107;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .header .badge {
+            background: #ffc107;
+            color: #1e3c72;
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            border-radius: 25px;
+            margin-top: 1rem;
+            font-weight: bold;
+        }
+
+        /* Navigation */
+        .nav-container {
+            background: #2c3e50;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 1rem 1.5rem;
+            display: inline-block;
+            transition: background 0.3s;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            background: #ffc107;
+            color: #2c3e50;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        /* Chapter Sections */
+        .chapter {
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 3rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .chapter-header {
+            background: linear-gradient(135deg, #2a5298, #1e3c72);
+            color: white;
+            padding: 1.5rem 2rem;
+        }
+
+        .chapter-header h2 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .chapter-header .chapter-number {
+            font-size: 1rem;
+            opacity: 0.8;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .chapter-content {
+            padding: 2rem;
+        }
+
+        .chapter-content h3 {
+            color: #2a5298;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid #ffc107;
+            padding-left: 1rem;
+        }
+
+        .chapter-content h4 {
+            color: #1e3c72;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .chapter-content p {
+            margin-bottom: 1rem;
+        }
+
+        .chapter-content ul, .chapter-content ol {
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        .chapter-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Tables */
+        .table-container {
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #f9f9f9;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #2a5298;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f1f1f1;
+        }
+
+        /* Activity Boxes */
+        .activity {
+            background: #e8f4fd;
+            border-left: 4px solid #ffc107;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .activity h4 {
+            color: #2a5298;
+            margin-top: 0;
+        }
+
+        .project {
+            background: #e8f8f5;
+            border-left: 4px solid #27ae60;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .project h4 {
+            color: #27ae60;
+        }
+
+        .note {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* Review Questions */
+        .review-questions {
+            background: #f5f5f5;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+        }
+
+        .review-questions h3 {
+            border-left: none;
+            padding-left: 0;
+            border-bottom: 2px solid #ffc107;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+
+        .review-questions ol, .review-questions ul {
+            margin-top: 1rem;
+        }
+
+        /* Glossary */
+        .glossary {
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 3rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .glossary-header {
+            background: #2c3e50;
+            color: white;
+            padding: 1.5rem 2rem;
+        }
+
+        .glossary-header h2 {
+            font-size: 1.8rem;
+        }
+
+        .glossary-content {
+            padding: 2rem;
+        }
+
+        .glossary-item {
+            border-bottom: 1px solid #eee;
+            padding: 0.8rem 0;
+        }
+
+        .glossary-item strong {
+            color: #2a5298;
+            font-size: 1.1rem;
+        }
+
+        /* Footer */
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1rem;
+            }
+            .chapter-header h2 {
+                font-size: 1.4rem;
+            }
+            nav a {
+                padding: 0.8rem 1rem;
+                font-size: 0.9rem;
+            }
+            .header h1 {
+                font-size: 1.8rem;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            .nav-container, .footer, .header {
+                display: none;
+            }
+            body {
+                background: white;
+            }
+            .chapter {
+                break-inside: avoid;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Science for Common Core</h1>
+        <p>Basic 9 (JHS 3) Textbook</p>
+        <div class="badge">Based on NaCCA CCP Curriculum</div>
+    </div>
+
+    <div class="nav-container">
+        <nav>
+            <a href="#chapter1">Ch 1: Diversity of Matter</a>
+            <a href="#chapter2">Ch 2: Cycles</a>
+            <a href="#chapter3">Ch 3: Systems</a>
+            <a href="#chapter4">Ch 4: Forces & Energy</a>
+            <a href="#chapter5">Ch 5: Humans & Environment</a>
+            <a href="#glossary">Glossary</a>
+            <a href="#review">Review</a>
+        </nav>
+    </div>
+
+    <div class="container">
+        <!-- Chapter 1 -->
+        <div id="chapter1" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 1</div>
+                <h2>The Diversity of Matter - Building Blocks of Our World</h2>
+            </div>
+            <div class="chapter-content">
+                <p>In this chapter, we will dive deeper into the world around us, exploring the very building blocks of matter and the complex systems they create. We will build on the knowledge from Basic 7 and 8 to understand how atoms combine, how cells become specialists, and how these concepts explain the world we live in.</p>
+                
+                <h3>Lesson 1.1: Atoms, Elements, Molecules, and Compounds</h3>
+                <p>An <strong>element</strong> is a pure substance that cannot be broken down into simpler substances by chemical means. It is made up of only <strong>one type of atom</strong>. Examples: Iron (Fe), Oxygen (O), Gold (Au).</p>
+                <p>A <strong>compound</strong> is a pure substance formed when two or more different elements combine chemically in a fixed ratio. Example: Water (H₂O) is made from Hydrogen and Oxygen.</p>
+                <p>A <strong>molecule</strong> is the smallest particle of a substance that can exist independently. Example: O₂ (oxygen gas), H₂O (water).</p>
+
+                <div class="table-container">
+                    <table>
+                        <tr>
+                            <th>Concept</th>
+                            <th>Definition</th>
+                            <th>Example</th>
+                        </tr>
+                        <tr>
+                            <td>Atom</td>
+                            <td>Smallest particle of an element</td>
+                            <td>A single iron (Fe) atom</td>
+                        </tr>
+                        <tr>
+                            <td>Element</td>
+                            <td>Pure substance of one type of atom</td>
+                            <td>Iron (Fe), Oxygen (O₂)</td>
+                        </tr>
+                        <tr>
+                            <td>Molecule</td>
+                            <td>Group of atoms chemically bonded</td>
+                            <td>O₂, H₂O</td>
+                        </tr>
+                        <tr>
+                            <td>Compound</td>
+                            <td>Two or more different elements bonded</td>
+                            <td>Water (H₂O), Salt (NaCl)</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <h3>Lesson 1.2: Acids, Bases, and Salts</h3>
+                <p><strong>Acids:</strong> Sour taste, turn blue litmus paper red, pH less than 7. Examples: lemon juice, vinegar.</p>
+                <p><strong>Bases:</strong> Bitter taste, feel soapy, turn red litmus paper blue, pH greater than 7. Examples: soap, baking soda.</p>
+                <p><strong>Salts:</strong> Formed when an acid reacts with a base. Neutralization: Acid + Base → Salt + Water. Example: Table salt (NaCl).</p>
+
+                <div class="activity">
+                    <h4>Activity 1.2: Creating a Model pH Scale</h4>
+                    <p><strong>Task:</strong> In groups, create a model of the pH scale from 0 to 14 using a long strip of paper. Colour the sections: red for acidic (0-6), green for neutral (7), purple for alkaline (8-14). Research household substances and place them correctly on your scale.</p>
+                    <p><strong>Core Competencies:</strong> Creativity and Innovation (CI), Critical Thinking (CP), Communication and Collaboration (CC)</p>
+                </div>
+
+                <h3>Lesson 1.3: Specialised Cells - Form Meets Function</h3>
+                <p><strong>Specialised cells</strong> are cells that have developed specific characteristics to perform a particular function. The process is called <strong>differentiation</strong>.</p>
+                <p><strong>Specialised Cells in Plants:</strong></p>
+                <ul>
+                    <li><strong>Epidermal Cells:</strong> Form a protective barrier, reduce water loss.</li>
+                    <li><strong>Guard Cells:</strong> Open and close stomata to control gas exchange.</li>
+                    <li><strong>Xylem Vessels:</strong> Transport water and minerals; provide support.</li>
+                    <li><strong>Cambium Cells:</strong> Responsible for growth in girth.</li>
+                </ul>
+                <p><strong>Specialised Cells in Humans:</strong></p>
+                <ul>
+                    <li><strong>Nerve Cells (Neurons):</strong> Carry electrical impulses/messages.</li>
+                    <li><strong>Red Blood Cells:</strong> Carry oxygen from lungs to all cells.</li>
+                    <li><strong>Muscle Cells:</strong> Contract to cause movement.</li>
+                    <li><strong>Sperm Cells:</strong> Swim to fertilize the egg.</li>
+                </ul>
+
+                <div class="activity">
+                    <h4>Activity 1.5: Making Models of Specialised Cells</h4>
+                    <p><strong>Task:</strong> Choose one specialised human cell. Use modelling clay or recycled materials to create a model. Label its main parts and prepare a short presentation explaining how the cell's structure suits its function.</p>
+                </div>
+
+                <div class="review-questions">
+                    <h3>Chapter 1 Review Questions</h3>
+                    <ol>
+                        <li>What is the difference between an element and a compound? Give one example of each.</li>
+                        <li>Explain how you could use red and blue litmus paper to test if a colourless liquid is an acid or a base.</li>
+                        <li>Why is water (H₂O) considered a compound, while oxygen gas (O₂) is not?</li>
+                        <li>Describe how the structure of a guard cell helps it perform its function in a plant.</li>
+                        <li>Which human cell loses its nucleus to function properly, and why is this adaptation important?</li>
+                        <li><strong>Challenge Question:</strong> Imagine a world where your muscle cells were shaped like red blood cells. Would you be able to move? Explain your reasoning.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chapter 2 -->
+        <div id="chapter2" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 2</div>
+                <h2>Cycles - Nature's Perfect Patterns</h2>
+            </div>
+            <div class="chapter-content">
+                <p>In Basic 7 and 8, you explored the Water Cycle and the Carbon Cycle. In this chapter, we will look at the Nitrogen Cycle and explore the life cycles of organisms, focusing on how farmers use their understanding of plant and animal growth.</p>
+
+                <h3>Lesson 2.1: The Nitrogen Cycle - Fuel for Life</h3>
+                <p>The nitrogen cycle is the process by which nitrogen is converted between its various chemical forms as it circulates through the atmosphere, soil, and living organisms.</p>
+                <p><strong>Five Stages of the Nitrogen Cycle:</strong></p>
+                <ol>
+                    <li><strong>Nitrogen Fixation:</strong> Converting unusable N₂ gas into ammonia (NH₃). Done by lightning, bacteria, and industry.</li>
+                    <li><strong>Nitrification:</strong> Bacteria convert ammonia → nitrites → nitrates (plants can absorb nitrates).</li>
+                    <li><strong>Assimilation:</strong> Plants absorb nitrates and use them to make proteins. Animals get nitrogen by eating plants.</li>
+                    <li><strong>Ammonification:</strong> Decomposers break down dead matter and waste, releasing ammonia back into soil.</li>
+                    <li><strong>Denitrification:</strong> Bacteria convert nitrates back into nitrogen gas, released into the atmosphere.</li>
+                </ol>
+
+                <div class="project">
+                    <h4>Project 2.1: The Sustainable Farming Project</h4>
+                    <p><strong>Task:</strong> Design a sustainable farming plan for a mixed plot of maize and beans. Predict how planting beans alongside maize will affect growth. Plant the crops and observe over 8-10 weeks. Present your findings, explaining how your project relates to the nitrogen cycle.</p>
+                </div>
+
+                <h3>Lesson 2.2: The Grasshopper - Incomplete Metamorphosis</h3>
+                <p><strong>Incomplete metamorphosis</strong> has three stages: egg → nymph → adult. The nymph looks like a small adult and lives in the same environment.</p>
+                <ul>
+                    <li><strong>Egg:</strong> Laid in soil in an egg pod.</li>
+                    <li><strong>Nymph:</strong> Hatches from egg, wingless, eats constantly, moults several times.</li>
+                    <li><strong>Adult:</strong> Fully developed wings, can fly and reproduce.</li>
+                </ul>
+
+                <div class="table-container">
+                    <table>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Complete Metamorphosis</th>
+                            <th>Incomplete Metamorphosis</th>
+                        </tr>
+                        <tr>
+                            <td>Stages</td>
+                            <td>Four: Egg → Larva → Pupa → Adult</td>
+                            <td>Three: Egg → Nymph → Adult</td>
+                        </tr>
+                        <tr>
+                            <td>Young Appearance</td>
+                            <td>Larva looks completely different from adult</td>
+                            <td>Nymph looks like small adult</td>
+                        </tr>
+                        <tr>
+                            <td>Pupal Stage</td>
+                            <td>Yes</td>
+                            <td>No</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <h3>Lesson 2.3: Crops from Seed to Harvest</h3>
+                <p><strong>Factors affecting crop maturity:</strong> Type of crop, type of soil, type of seed bed, climate, fertilizer application.</p>
+                <p><strong>Uses at different stages:</strong></p>
+                <ul>
+                    <li><strong>Immature/Green Stage:</strong> Eaten fresh, tender (e.g., green beans, sweet corn, okra).</li>
+                    <li><strong>Mature/Ripe Stage:</strong> Stored for long time, used for seeds, processed (e.g., maize flour, groundnut paste).</li>
+                </ul>
+
+                <h3>Lesson 2.4: Feeding Animals for Growth and Production</h3>
+                <p><strong>Types of Animal Feed:</strong></p>
+                <ul>
+                    <li><strong>Roughages:</strong> High fibre, for ruminants (cattle, sheep, goats). Examples: grass, hay, silage.</li>
+                    <li><strong>Concentrates:</strong> High energy or protein, for monogastrics (pigs, poultry). Examples: maize, fishmeal, soya bean meal.</li>
+                </ul>
+
+                <div class="table-container">
+                    <table>
+                        <tr>
+                            <th>Stage of Growth</th>
+                            <th>Nutritional Need</th>
+                            <th>Example Feed for Poultry</th>
+                        </tr>
+                        <tr>
+                            <td>Young (Chicks)</td>
+                            <td>High protein for rapid growth</td>
+                            <td>Chick Starter Mash</td>
+                        </tr>
+                        <tr>
+                            <td>Growers (Pullets)</td>
+                            <td>Balanced diet for bone development</td>
+                            <td>Grower Mash</td>
+                        </tr>
+                        <tr>
+                            <td>Mature/Laying Hens</td>
+                            <td>High calcium for eggshells</td>
+                            <td>Layers Mash</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="review-questions">
+                    <h3>Chapter 2 Review Questions</h3>
+                    <ol>
+                        <li>Name the five main processes in the nitrogen cycle. Which two are carried out by bacteria?</li>
+                        <li>Why is the nitrogen cycle described as a "repeated pattern"?</li>
+                        <li>List two key differences between the life cycle of a housefly and that of a grasshopper.</li>
+                        <li>A farmer wants to harvest sweet corn for a weekend market. Should they harvest it at the immature or mature stage? Explain.</li>
+                        <li>Why is it important to feed young chicks a different type of feed from laying hens?</li>
+                        <li><strong>Challenge Question:</strong> Predict what would happen to the nitrogen cycle if all the decomposer bacteria in the soil suddenly died. How would this affect plant growth?</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chapter 3 -->
+        <div id="chapter3" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 3</div>
+                <h2>Systems - Working Together</h2>
+            </div>
+            <div class="chapter-content">
+                <p>In this chapter, we will explore how different systems work together—the circulatory and respiratory systems in the human body, the solar system's smaller bodies, ecosystems, and the science of composting.</p>
+
+                <h3>Lesson 3.1: The Transport System - Blood and Circulation</h3>
+                <p>The heart is a muscular organ with four chambers:</p>
+                <ul>
+                    <li><strong>Right Atrium:</strong> Receives deoxygenated blood from the body.</li>
+                    <li><strong>Right Ventricle:</strong> Pumps deoxygenated blood to the lungs.</li>
+                    <li><strong>Left Atrium:</strong> Receives oxygenated blood from the lungs.</li>
+                    <li><strong>Left Ventricle:</strong> Pumps oxygenated blood to the body (strongest chamber).</li>
+                </ul>
+                <p><strong>Blood vessels:</strong> Arteries (away from heart), Veins (toward heart), Capillaries (exchange site).</p>
+                <p><strong>Blood components:</strong> Plasma (liquid carrier), Red blood cells (carry oxygen), White blood cells (fight infection), Platelets (blood clotting).</p>
+
+                <h3>Lesson 3.2: Health of the Circulatory System</h3>
+                <ul>
+                    <li><strong>Hypertension:</strong> High blood pressure. Prevention: exercise, low salt diet.</li>
+                    <li><strong>Atherosclerosis:</strong> Hardening of arteries. Prevention: healthy diet, no smoking.</li>
+                    <li><strong>Anaemia:</strong> Lack of healthy red blood cells. Prevention: iron-rich foods.</li>
+                </ul>
+
+                <div class="activity">
+                    <h4>Activity 3.2: Public Health Leaflet</h4>
+                    <p><strong>Task:</strong> Create an informative health leaflet about one circulatory system disease. Include definition, causes, effects, and prevention steps.</p>
+                </div>
+
+                <h3>Lesson 3.3: The Breathing System and Its Connection</h3>
+                <p><strong>Respiration</strong> is the chemical reaction that releases energy from glucose: Glucose + Oxygen → Carbon Dioxide + Water + Energy.</p>
+                <p><strong>Alveoli</strong> are tiny air sacs where gas exchange occurs. Adaptations: large surface area, thin walls, rich blood supply.</p>
+
+                <h3>Lesson 3.4: Comets and Asteroids</h3>
+                <ul>
+                    <li><strong>Asteroids:</strong> Rocky/metallic objects in the Asteroid Belt between Mars and Jupiter.</li>
+                    <li><strong>Comets:</strong> Icy "dirty snowballs" from the Kuiper Belt or Oort Cloud. Develop tails when near the Sun.</li>
+                </ul>
+
+                <h3>Lesson 3.5: Interdependence in Ecosystems</h3>
+                <p><strong>Habitat:</strong> The physical place where an organism lives. <strong>Ecological Niche:</strong> The role or "job" of an organism.</p>
+                <p><strong>Human-induced interferences:</strong> Deforestation, "galamsey" (illegal mining), pollution, bush burning, overfishing.</p>
+
+                <h3>Lesson 3.6: The Science of Composting</h3>
+                <p><strong>Composting</strong> is the controlled decomposition of organic waste. The recipe: mix "browns" (carbon-rich, e.g., dry leaves) with "greens" (nitrogen-rich, e.g., food scraps). Add air and moisture.</p>
+
+                <div class="project">
+                    <h4>Activity 3.7: Building a School Compost Project</h4>
+                    <p><strong>Task:</strong> Design, build, and manage a compost system for the school garden. Layer browns and greens, turn the pile weekly, and use the finished compost in the garden.</p>
+                </div>
+
+                <div class="review-questions">
+                    <h3>Chapter 3 Review Questions</h3>
+                    <ol>
+                        <li>Trace the path of a deoxygenated red blood cell from the superior vena cava to the aorta. Name all the heart chambers and blood vessels it passes through.</li>
+                        <li>How does the structure of an alveolus make it ideal for gas exchange?</li>
+                        <li>Distinguish between an asteroid and a comet, giving two differences in composition and one difference in location.</li>
+                        <li>Explain the difference between a habitat and an ecological niche using a Ghanaian example.</li>
+                        <li>A river has been polluted by "galamsey" operations. Describe three ways this could affect the ecosystem.</li>
+                        <li>Why is it important to turn a compost pile regularly? What happens if you don't?</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chapter 4 -->
+        <div id="chapter4" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 4</div>
+                <h2>Forces and Energy - Powering Our World</h2>
+            </div>
+            <div class="chapter-content">
+                <p>In this chapter, we will learn how to calculate the energy we use, explore the behaviour of light, build electrical circuits, and understand Newton's Laws of Motion.</p>
+
+                <h3>Lesson 4.1: Saving Energy - Why It Matters</h3>
+                <p><strong>Ways to conserve energy:</strong> Switch off lights, use LED bulbs, iron in bulk, put lids on pots when cooking, switch off appliances at the wall.</p>
+
+                <div class="activity">
+                    <h4>Activity 4.1: Home Energy Audit</h4>
+                    <p><strong>Task:</strong> Conduct an energy audit of your home. Record appliances, whether they are left on, and identify energy-saving tips. Present findings to your family.</p>
+                </div>
+
+                <h3>Lesson 4.2: Calculating Energy Consumption</h3>
+                <p><strong>Power (P) = Current (I) × Voltage (V)</strong> (measured in watts)</p>
+                <p><strong>Energy (kWh) = Power (kW) × Time (h)</strong></p>
+                <p><strong>Cost = Energy (kWh) × Price per kWh</strong></p>
+
+                <div class="note">
+                    <h4>Example Calculation:</h4>
+                    <p>An iron with 1200 W is used for 2 hours. Energy = 1.2 kW × 2 h = 2.4 kWh. At GH¢ 1.20 per kWh, cost = 2.4 × 1.20 = GH¢ 2.88.</p>
+                </div>
+
+                <h3>Lesson 4.3: Light - More Than Meets the Eye</h3>
+                <ul>
+                    <li><strong>Umbra:</strong> Darkest part of a shadow where all light is blocked.</li>
+                    <li><strong>Penumbra:</strong> Lighter part where only some light is blocked.</li>
+                    <li><strong>Solar Eclipse:</strong> Moon passes between Sun and Earth, casting shadow on Earth.</li>
+                    <li><strong>Lunar Eclipse:</strong> Earth passes between Sun and Moon, casting shadow on Moon.</li>
+                    <li><strong>Refraction:</strong> Bending of light when it passes from one medium to another.</li>
+                </ul>
+
+                <div class="activity">
+                    <h4>Activity 4.3.1: Build a Pinhole Camera</h4>
+                    <p><strong>Materials:</strong> Cardboard box, black paint, pin, tracing paper, foil. Make a tiny hole in foil and see an inverted image on the screen!</p>
+                </div>
+
+                <h3>Lesson 4.4: Series and Parallel Circuits</h3>
+                <ul>
+                    <li><strong>Series Circuit:</strong> One path for current. If one bulb blows, all go out. Bulbs become dimmer as you add more.</li>
+                    <li><strong>Parallel Circuit:</strong> Multiple paths. If one bulb blows, others stay on. Bulbs maintain brightness.</li>
+                </ul>
+                <p><strong>Ohm's Law: V = I × R</strong> (Voltage = Current × Resistance)</p>
+
+                <h3>Lesson 4.5: Diodes and Biasing</h3>
+                <ul>
+                    <li><strong>Diode:</strong> One-way valve for electricity.</li>
+                    <li><strong>Forward Bias:</strong> Current flows (LED lights up).</li>
+                    <li><strong>Reverse Bias:</strong> Current blocked (LED off).</li>
+                </ul>
+
+                <h3>Lesson 4.6: Newton's Laws of Motion</h3>
+                <ul>
+                    <li><strong>First Law (Inertia):</strong> Objects resist changes in motion. (Seatbelts keep you safe when car stops.)</li>
+                    <li><strong>Second Law (F = ma):</strong> Force = mass × acceleration. (Harder push = faster acceleration; heavier object = slower acceleration.)</li>
+                    <li><strong>Third Law (Action-Reaction):</strong> Every action has an equal and opposite reaction. (Walking: foot pushes back, ground pushes forward.)</li>
+                </ul>
+
+                <div class="project">
+                    <h4>Project 4.9: The Maker Challenge</h4>
+                    <p><strong>Task:</strong> In groups, design and manufacture a simple agricultural tool using locally available materials. Identify a need, sketch a design, select materials, construct, test, and present your tool to the class.</p>
+                </div>
+
+                <div class="review-questions">
+                    <h3>Chapter 4 Review Questions</h3>
+                    <ol>
+                        <li>Explain two practical ways to conserve electricity at home and why they work.</li>
+                        <li>A 1500 W iron is used for 3 hours. Calculate energy in kWh and cost at GH¢ 1.20 per kWh.</li>
+                        <li>Describe what happens during a total solar eclipse using "umbra" and "penumbra."</li>
+                        <li>What is the key difference between a series circuit and a parallel circuit?</li>
+                        <li>State Newton's Third Law and give one example.</li>
+                        <li>Explain why a sharp knife cuts more easily than a blunt knife using the concept of pressure.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chapter 5 -->
+        <div id="chapter5" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 5</div>
+                <h2>Humans and the Environment - Our Shared Responsibility</h2>
+            </div>
+            <div class="chapter-content">
+                <p>In this final chapter, we explore the relationship between humans and the environment—waste management, human health, industry, climate change, and the uses of plants.</p>
+
+                <h3>Lesson 5.1: The Science of Waste</h3>
+                <p><strong>Types of waste:</strong> Solid, organic, liquid, electronic (e-waste), plastic.</p>
+                <p><strong>Scientific waste management methods:</strong></p>
+                <ul>
+                    <li><strong>Recycling:</strong> Processing waste to make new products.</li>
+                    <li><strong>Composting:</strong> Decomposing organic waste into fertilizer.</li>
+                    <li><strong>Waste-to-Energy:</strong> Burning waste to generate electricity.</li>
+                    <li><strong>Biogas Digesters:</strong> Anaerobic decomposition to produce cooking gas.</li>
+                </ul>
+
+                <div class="activity">
+                    <h4>Activity 5.1: School Waste Audit</h4>
+                    <p><strong>Task:</strong> Conduct a waste audit at your school. Collect, sort, and weigh waste. Propose a scientifically sound waste management plan.</p>
+                </div>
+
+                <h3>Lesson 5.2: Non-Communicable Diseases</h3>
+                <p><strong>NCDs</strong> are not infectious and are often linked to lifestyle. Examples: cancer, diabetes, hypertension.</p>
+                <p><strong>Cancer prevention:</strong> Avoid tobacco, eat healthy, maintain healthy weight, regular check-ups.</p>
+
+                <h3>Lesson 5.3: Fungal Diseases</h3>
+                <ul>
+                    <li><strong>Ringworm:</strong> Itchy ring-shaped rash. Prevention: keep skin clean and dry, don't share personal items.</li>
+                    <li><strong>Candidiasis (Thrush):</strong> White patches in mouth. Prevention: good hygiene.</li>
+                </ul>
+
+                <h3>Lesson 5.4: Science and Industry</h3>
+                <p><strong>Indigenous industries:</strong> Gari processing (fermentation, roasting), soap-making (saponification).</p>
+                <p><strong>Modern industries:</strong> Bread making (yeast fermentation), fruit juice (pasteurization).</p>
+
+                <h3>Lesson 5.5: Climate Change and Green Economy</h3>
+                <p><strong>Green economy practices:</strong> Solar power, biogas, agroforestry, organic farming, recycling, reforestation.</p>
+
+                <div class="project">
+                    <h4>Project 5.6: Our Green Ghana Action Project</h4>
+                    <p><strong>Task:</strong> Design and implement a green economy project in your school or community. Identify a problem, research a solution, plan, implement, and present your results.</p>
+                </div>
+
+                <h3>Lesson 5.6: The Many Uses of Plants</h3>
+                <div class="table-container">
+                    <table>
+                        <tr>
+                            <th>Plant Part</th>
+                            <th>Agricultural Uses</th>
+                            <th>Non-Agricultural Uses</th>
+                        </tr>
+                        <tr>
+                            <td>Roots</td>
+                            <td>Planting material</td>
+                            <td>Food, medicine</td>
+                        </tr>
+                        <tr>
+                            <td>Stems</td>
+                            <td>Tools, animal housing</td>
+                            <td>Construction, fuel, furniture</td>
+                        </tr>
+                        <tr>
+                            <td>Leaves</td>
+                            <td>Animal feed, mulch</td>
+                            <td>Food, medicine, wrapping</td>
+                        </tr>
+                        <tr>
+                            <td>Fruits</td>
+                            <td>Planting material</td>
+                            <td>Food, juice, cocoa processing</td>
+                        </tr>
+                        <tr>
+                            <td>Seeds</td>
+                            <td>Planting, soil improvement</td>
+                            <td>Food, processing into oil or paste</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="review-questions">
+                    <h3>Chapter 5 Review Questions</h3>
+                    <ol>
+                        <li>List three types of waste and suggest one scientific method of managing each.</li>
+                        <li>Explain the difference between recycling and upcycling. Give one example of each.</li>
+                        <li>What is a non-communicable disease? Name one and describe two lifestyle factors that contribute to it.</li>
+                        <li>How is ringworm transmitted? What steps can you take to prevent it?</li>
+                        <li>Describe the scientific process of saponification.</li>
+                        <li>Define a "green economy." Give two examples of green economy practices.</li>
+                        <li>Name four plant parts and describe one agricultural use and one non-agricultural use for each.</li>
+                        <li><strong>Challenge Question:</strong> Design a small business that solves an environmental problem in your community. What scientific principles does it use? How does it contribute to a green economy?</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Glossary -->
+        <div id="glossary" class="glossary">
+            <div class="glossary-header">
+                <h2>Glossary of Key Terms</h2>
+            </div>
+            <div class="glossary-content">
+                <div class="glossary-item"><strong>Acid</strong> – A substance with pH less than 7, tastes sour, turns blue litmus red.</div>
+                <div class="glossary-item"><strong>Alveoli</strong> – Tiny air sacs in the lungs where gas exchange occurs.</div>
+                <div class="glossary-item"><strong>Atom</strong> – The smallest particle of an element.</div>
+                <div class="glossary-item"><strong>Base</strong> – A substance with pH greater than 7, tastes bitter, turns red litmus blue.</div>
+                <div class="glossary-item"><strong>Compound</strong> – A substance made of two or more different elements chemically bonded.</div>
+                <div class="glossary-item"><strong>Ecosystem</strong> – A community of living organisms interacting with their environment.</div>
+                <div class="glossary-item"><strong>Element</strong> – A pure substance made of only one type of atom.</div>
+                <div class="glossary-item"><strong>Energy Conservation</strong> – Reducing the amount of energy used.</div>
+                <div class="glossary-item"><strong>Incomplete Metamorphosis</strong> – Insect development: egg → nymph → adult.</div>
+                <div class="glossary-item"><strong>Kilowatt-hour (kWh)</strong> – Unit of electrical energy.</div>
+                <div class="glossary-item"><strong>Newton's Laws</strong> – Three laws describing motion: inertia, F=ma, action-reaction.</div>
+                <div class="glossary-item"><strong>Nitrogen Cycle</strong> – The circulation of nitrogen through the environment.</div>
+                <div class="glossary-item"><strong>Non-Communicable Disease (NCD)</strong> – A disease not infectious, often linked to lifestyle.</div>
+                <div class="glossary-item"><strong>Ohm's Law</strong> – V = I × R (Voltage = Current × Resistance).</div>
+                <div class="glossary-item"><strong>Parallel Circuit</strong> – A circuit with multiple paths for current.</div>
+                <div class="glossary-item"><strong>Pressure</strong> – Force per unit area (Pressure = Force/Area).</div>
+                <div class="glossary-item"><strong>Refraction</strong> – The bending of light when it passes from one medium to another.</div>
+                <div class="glossary-item"><strong>Series Circuit</strong> – A circuit with one path for current.</div>
+                <div class="glossary-item"><strong>Specialised Cell</strong> – A cell adapted to perform a specific function.</div>
+            </div>
+        </div>
+
+        <!-- Final Review Section -->
+        <div id="review" class="chapter">
+            <div class="chapter-header">
+                <h2>Comprehensive Review Questions</h2>
+            </div>
+            <div class="chapter-content">
+                <h3>Section A: Multiple Choice</h3>
+                <ol>
+                    <li>Which of the following is the smallest particle of an element? (A) Molecule (B) Compound (C) Atom (D) Ion</li>
+                    <li>In the nitrogen cycle, which process converts ammonia into nitrates? (A) Fixation (B) Nitrification (C) Ammonification (D) Denitrification</li>
+                    <li>Which chamber of the heart pumps oxygenated blood to the rest of the body? (A) Right atrium (B) Right ventricle (C) Left atrium (D) Left ventricle</li>
+                    <li>A 2000 W electric heater used for 3 hours consumes how many kWh? (A) 0.6 (B) 6 (C) 60 (D) 600</li>
+                    <li>Which is an example of a non-communicable disease? (A) Malaria (B) Ringworm (C) Hepatitis (D) Cancer</li>
+                </ol>
+
+                <h3>Section B: Short Answer</h3>
+                <ol start="6">
+                    <li>Explain the difference between an element and a compound. Give one example of each.</li>
+                    <li>Describe the role of bacteria in the nitrogen cycle. Name two different types and what they do.</li>
+                    <li>State Newton's Second Law of Motion. Write the formula and explain each symbol.</li>
+                    <li>What is the difference between a series circuit and a parallel circuit?</li>
+                    <li>Name two scientific methods of waste management and briefly explain how each works.</li>
+                </ol>
+
+                <h3>Section C: Extended Response</h3>
+                <ol start="11">
+                    <li><strong>Human Body Systems:</strong> Describe how the circulatory and respiratory systems work together to provide oxygen and remove carbon dioxide.</li>
+                    <li><strong>Ecosystems:</strong> A community clears a forest to plant more crops. Predict three negative effects and explain how one effect could disrupt the balance.</li>
+                    <li><strong>Energy Conservation:</strong> A household uses a 1500 W iron for 4 hours, a 60 W fan for 50 hours, and a 100 W TV for 20 hours in one week. Calculate total energy in kWh and cost at GH¢ 1.20/kWh. Suggest two ways to conserve energy.</li>
+                    <li><strong>Green Economy:</strong> Propose a green economy project for your district. Describe the project, explain the scientific principles, and how it contributes to sustainable development.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Science for Common Core - Basic 9 Textbook</p>
+        <p>Based on the NaCCA Common Core Programme Curriculum | September 2020</p>
+        <p>© National Council for Curriculum and Assessment (NaCCA) | For Training Purposes</p>
+    </div>
+</body>
+</html>

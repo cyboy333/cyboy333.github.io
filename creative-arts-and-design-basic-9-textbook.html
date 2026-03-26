@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<a href="/index.html">Home</a><br>
+<a href="webpage-101.html">Webpage 101</a><br>
+  <a href="computing-basic9.html">COMPUTING BASIC 9-STRAND 1</a><br>
+  <a href="/science-bs9.html">SCIENCE BASIC 9</a><br>
+  <a href="/science-basic9-textbook.html">SCIENCE BASIC 9-SIMPLIFIED</a><br>
+  <a href="/creative-arts-and-design-basic-9-textbook.html">CREATIVE ARTS AND DESIGN BASIC 9 -SIMPLIFIED</a><br>
+  <a href="/777.html">CAREER TECHNOLOGY BASIC 9</a><br>
+  <a href="/movie-hub.html">Movie Hub</a>
+  <br>
+ 
+<a href="/info-101.html">Info</a>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Arts and Design - Basic 9 Textbook</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f5f0;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #8B4513, #CD853F);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            border-bottom: 4px solid #FFD700;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .header .badge {
+            background: #FFD700;
+            color: #8B4513;
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            border-radius: 25px;
+            margin-top: 1rem;
+            font-weight: bold;
+        }
+
+        /* Navigation */
+        .nav-container {
+            background: #5D3A1A;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 1rem 1.5rem;
+            display: inline-block;
+            transition: background 0.3s;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            background: #FFD700;
+            color: #5D3A1A;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        /* Chapter Sections */
+        .chapter {
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 3rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .chapter-header {
+            background: linear-gradient(135deg, #CD853F, #8B4513);
+            color: white;
+            padding: 1.5rem 2rem;
+        }
+
+        .chapter-header h2 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .chapter-header .chapter-number {
+            font-size: 1rem;
+            opacity: 0.8;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .chapter-content {
+            padding: 2rem;
+        }
+
+        .chapter-content h3 {
+            color: #CD853F;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid #FFD700;
+            padding-left: 1rem;
+        }
+
+        .chapter-content h4 {
+            color: #8B4513;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .chapter-content p {
+            margin-bottom: 1rem;
+        }
+
+        .chapter-content ul, .chapter-content ol {
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        .chapter-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Tables */
+        .table-container {
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #f9f9f9;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #CD853F;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f1f1f1;
+        }
+
+        /* Activity Boxes */
+        .activity {
+            background: #FFF8E7;
+            border-left: 4px solid #FFD700;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .activity h4 {
+            color: #CD853F;
+            margin-top: 0;
+        }
+
+        .project {
+            background: #E8F0F5;
+            border-left: 4px solid #2E8B57;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .project h4 {
+            color: #2E8B57;
+        }
+
+        .note {
+            background: #FFF3E0;
+            border-left: 4px solid #FFA500;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .artwork-showcase {
+            background: #F5E6D3;
+            border-radius: 8px;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            text-align: center;
+        }
+
+        .artwork-showcase p {
+            font-style: italic;
+            color: #666;
+        }
+
+        /* Review Questions */
+        .review-questions {
+            background: #f5f5f5;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+        }
+
+        .review-questions h3 {
+            border-left: none;
+            padding-left: 0;
+            border-bottom: 2px solid #FFD700;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+
+        .review-questions ol, .review-questions ul {
+            margin-top: 1rem;
+        }
+
+        /* Glossary */
+        .glossary {
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 3rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .glossary-header {
+            background: #5D3A1A;
+            color: white;
+            padding: 1.5rem 2rem;
+        }
+
+        .glossary-header h2 {
+            font-size: 1.8rem;
+        }
+
+        .glossary-content {
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 0.5rem;
+        }
+
+        .glossary-item {
+            border-bottom: 1px solid #eee;
+            padding: 0.8rem 0;
+        }
+
+        .glossary-item strong {
+            color: #CD853F;
+            font-size: 1rem;
+        }
+
+        /* Footer */
+        .footer {
+            background: #5D3A1A;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1rem;
+            }
+            .chapter-header h2 {
+                font-size: 1.4rem;
+            }
+            nav a {
+                padding: 0.8rem 1rem;
+                font-size: 0.9rem;
+            }
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            .glossary-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            .nav-container, .footer, .header {
+                display: none;
+            }
+            body {
+                background: white;
+            }
+            .chapter {
+                break-inside: avoid;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Creative Arts and Design</h1>
+        <p>Basic 9 (JHS 3) Textbook</p>
+        <div class="badge">Based on NaCCA CCP Curriculum</div>
+    </div>
+
+    <div class="nav-container">
+        <nav>
+            <a href="#chapter1">Ch 1: Design</a>
+            <a href="#chapter2">Ch 2: Visual Arts</a>
+            <a href="#chapter3">Ch 3: Music</a>
+            <a href="#chapter4">Ch 4: Dance & Drama</a>
+            <a href="#chapter5">Ch 5: Connections</a>
+            <a href="#glossary">Glossary</a>
+            <a href="#review">Review</a>
+        </nav>
+    </div>
+
+    <div class="container">
+        <!-- Chapter 1: Design -->
+        <div id="chapter1" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 1</div>
+                <h2>Design - Form, Value, and Proportion</h2>
+            </div>
+            <div class="chapter-content">
+                <p>In Basic 7 and 8, you explored the elements of design (dots, lines, shapes, texture, colour) and principles (balance, rhythm, repetition, unity, variety). Now, in Basic 9, you will deepen your understanding by focusing on two new elements—<strong>form</strong> and <strong>value</strong>—and two new principles—<strong>variety</strong> and <strong>proportion</strong>.</p>
+
+                <h3>Lesson 1.1: Form and Value in Design</h3>
+                <p><strong>Form</strong> refers to the three-dimensional quality of an object. While a shape is flat (2-D), a form has height, width, and depth. Examples: spherical form of an orange, cylindrical form of a tree trunk, cubic form of a building.</p>
+                <p><strong>Value</strong> refers to the lightness or darkness of a colour. It is created by adding white (tint) to make a colour lighter or adding black (shade) to make it darker.</p>
+
+                <div class="activity">
+                    <h4>Activity 1.1: Exploring Form and Value</h4>
+                    <p><strong>Task:</strong> Take a walk around your school or community. Find and sketch three natural objects and three manmade objects. For each sketch, label the dominant form (spherical, cylindrical, cubic) and show how value creates the illusion of three-dimensionality.</p>
+                </div>
+
+                <h3>Lesson 1.2: Variety and Proportion in Design</h3>
+                <p><strong>Variety</strong> is the use of different elements (lines, shapes, colours, textures) in a design to create interest and avoid monotony.</p>
+                <p><strong>Proportion</strong> refers to the relationship between the sizes of different parts of a design. Good proportion creates balance and harmony.</p>
+
+                <div class="activity">
+                    <h4>Activity 1.2: Analysing Proportion</h4>
+                    <p><strong>Task:</strong> Find a picture of a famous building or natural object. Analyse the proportion of its parts. Draw the object and label how the sizes of different parts relate to each other.</p>
+                </div>
+
+                <h3>Lesson 1.3: 3-D Drawing and Shading Techniques</h3>
+                <p>To make a drawing look three-dimensional, you need to use shading techniques:</p>
+                <div class="table-container">
+                    <table>
+                        <tr>
+                            <th>Technique</th>
+                            <th>Description</th>
+                            <th>How to Do It</th>
+                        </tr>
+                        <tr>
+                            <td>Hatching</td>
+                            <td>Parallel lines placed close together</td>
+                            <td>Draw lines in one direction; closer lines = darker area</td>
+                        </tr>
+                        <tr>
+                            <td>Cross-Hatching</td>
+                            <td>Layers of hatching lines in different directions</td>
+                            <td>Draw one set of parallel lines, then another crossing over them</td>
+                        </tr>
+                        <tr>
+                            <td>Stippling</td>
+                            <td>Small dots used to create tone</td>
+                            <td>Place dots close together for dark areas, far apart for light areas</td>
+                        </tr>
+                        <tr>
+                            <td>Blending/Smoothing</td>
+                            <td>Gradual transition from dark to light</td>
+                            <td>Use finger or blending stump to smudge pencil or charcoal</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="artwork-showcase">
+                    <p>🎨 "Shading transforms a flat circle into a three-dimensional sphere. The highlight, mid-tone, core shadow, and cast shadow work together to create form."</p>
+                </div>
+
+                <h3>Lesson 1.4: The Design Process</h3>
+                <p><strong>Creativity</strong> is the ability to generate new and original ideas. <strong>Innovation</strong> is the process of turning a creative idea into a practical solution.</p>
+                <p><strong>The Seven Steps of the Design Process:</strong></p>
+                <ol>
+                    <li><strong>Define:</strong> Clearly state the problem to solve.</li>
+                    <li><strong>Brief:</strong> Write project goals and constraints.</li>
+                    <li><strong>Research:</strong> Gather information about the problem.</li>
+                    <li><strong>Ideation:</strong> Brainstorm many different ideas.</li>
+                    <li><strong>Prototype:</strong> Create a rough version to test.</li>
+                    <li><strong>Test:</strong> Try out the prototype.</li>
+                    <li><strong>Refine:</strong> Improve based on testing.</li>
+                </ol>
+
+                <div class="project">
+                    <h4>Project 1.1: Design and Model a Simple Product</h4>
+                    <p><strong>Task:</strong> Identify a problem in your school or community. Using the design process, create a model of your solution using cardboard, clay, or paper pulp. Display your model and explain your design process to the class.</p>
+                </div>
+
+                <div class="review-questions">
+                    <h3>Chapter 1 Review Questions</h3>
+                    <ol>
+                        <li>What is the difference between form and shape? Give one example of each.</li>
+                        <li>Describe two shading techniques and explain how they create the illusion of depth.</li>
+                        <li>What is the difference between creativity and innovation? Give an example of each.</li>
+                        <li>List the seven steps of the design process in order.</li>
+                        <li><strong>Practical Task:</strong> Create a 3-D model of a simple object using clay or paper pulp. Write a short evaluation of your process.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chapter 2: Visual Arts - Casting, Assemblage, and Folding -->
+        <div id="chapter2" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 2</div>
+                <h2>Visual Arts - Casting, Assemblage, and Folding</h2>
+            </div>
+            <div class="chapter-content">
+                <p>In Basic 7, you explored still-life drawing and modelling. In Basic 8, you learned about drawing from observation, printmaking, and weaving. Now, in Basic 9, you will explore three new techniques: <strong>casting</strong>, <strong>assemblage</strong>, and <strong>folding</strong>.</p>
+
+                <h3>Lesson 2.1: Casting - Creating Reproductions</h3>
+                <p><strong>Casting</strong> is a process of creating a three-dimensional form by pouring a liquid material into a mould and allowing it to harden.</p>
+                <p><strong>Materials:</strong> Plaster of Paris, clay, paper pulp, resin.</p>
+                <p><strong>Basic Casting Process:</strong> Create a mould → Prepare casting material → Pour → Set → Remove → Finish.</p>
+
+                <div class="activity">
+                    <h4>Activity 2.1: Simple Plaster Casting</h4>
+                    <p><strong>Task:</strong> Use clay to create a simple mould (e.g., leaf impression). Mix plaster of Paris and pour it into the mould. Once set, remove the cast and discuss the results.</p>
+                </div>
+
+                <h3>Lesson 2.2: Assemblage - Building from Found Objects</h3>
+                <p><strong>Assemblage</strong> is an artistic technique where three-dimensional artwork is created by combining found objects or non-traditional materials.</p>
+                <p><strong>Materials:</strong> Wood scraps, metal pieces, bottle caps, buttons, fabric scraps, glue, wire.</p>
+
+                <div class="activity">
+                    <h4>Activity 2.2: Creating an Assemblage</h4>
+                    <p><strong>Task:</strong> Collect found objects from your home or school. Arrange them on a base to create a face, animal, or abstract composition. Give your work a title and write an artist's statement explaining your choices.</p>
+                </div>
+
+                <h3>Lesson 2.3: Folding - Transforming Flat Materials</h3>
+                <p><strong>Folding techniques:</strong></p>
+                <ul>
+                    <li><strong>Creasing:</strong> Making a sharp fold line by pressing firmly.</li>
+                    <li><strong>Pleating:</strong> Folding back and forth like a fan.</li>
+                    <li><strong>Knotting:</strong> Tying materials (fabric, rope) together.</li>
+                    <li><strong>Origami:</strong> The Japanese art of paper folding.</li>
+                </ul>
+
+                <div class="activity">
+                    <h4>Activity 2.3: Paper Folding</h4>
+                    <p><strong>Task:</strong> Learn to fold a simple origami shape (crane, box, or flower). Experiment with creating your own folded design using paper or fabric for decoration.</p>
+                </div>
+
+                <h3>Lesson 2.4: Safety and Maintenance</h3>
+                <div class="table-container">
+                    <table>
+                        <tr>
+                            <th>Tool/Material</th>
+                            <th>Safety Rule</th>
+                            <th>Maintenance Tip</th>
+                        </tr>
+                        <tr>
+                            <td>Cutting Tools</td>
+                            <td>Cut away from your body</td>
+                            <td>Clean after use; store safely</td>
+                        </tr>
+                        <tr>
+                            <td>Plaster of Paris</td>
+                            <td>Avoid inhaling dust</td>
+                            <td>Store in dry container; clean tools immediately</td>
+                        </tr>
+                        <tr>
+                            <td>Adhesives</td>
+                            <td>Work in ventilated area</td>
+                            <td>Keep containers tightly closed</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="review-questions">
+                    <h3>Chapter 2 Review Questions</h3>
+                    <ol>
+                        <li>Describe the basic steps of the casting process.</li>
+                        <li>What is assemblage? List three materials you could use.</li>
+                        <li>Name four folding techniques and describe one use for each.</li>
+                        <li>Explain one safety rule for using cutting tools.</li>
+                        <li><strong>Practical Task:</strong> Create an artwork using casting, assemblage, or folding that reflects a theme (e.g., Ghanaian culture, environmental protection). Display your work and write an artist's statement.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chapter 3: Performing Arts - Music -->
+        <div id="chapter3" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 3</div>
+                <h2>Performing Arts - Music</h2>
+            </div>
+            <div class="chapter-content">
+                <p>In Basic 7, you learned about scales and note values. In Basic 8, you explored tempo and dynamics. Now, in Basic 9, you will learn about <strong>triads</strong>, <strong>chord progressions</strong>, and <strong>improvisation</strong>.</p>
+
+                <h3>Lesson 3.1: Triads - The Building Blocks of Harmony</h3>
+                <p>A <strong>triad</strong> is a three-note chord consisting of a root, a third, and a fifth. Triads are the foundation of harmony.</p>
+                <div class="table-container">
+                    <table>
+                        <tr>
+                            <th>Degree</th>
+                            <th>Triad (C Major)</th>
+                            <th>Notes</th>
+                            <th>Chord Symbol</th>
+                        </tr>
+                        <tr><td>I</td><td>C major</td><td>C - E - G</td><td>C</td></tr>
+                        <tr><td>II</td><td>D minor</td><td>D - F - A</td><td>Dm</td></tr>
+                        <tr><td>III</td><td>E minor</td><td>E - G - B</td><td>Em</td></tr>
+                        <tr><td>IV</td><td>F major</td><td>F - A - C</td><td>F</td></tr>
+                        <tr><td>V</td><td>G major</td><td>G - B - D</td><td>G</td></tr>
+                        <tr><td>VI</td><td>A minor</td><td>A - C - E</td><td>Am</td></tr>
+                        <tr><td>VII</td><td>B diminished</td><td>B - D - F</td><td>Bdim</td></tr>
+                    </table>
+                </div>
+
+                <div class="activity">
+                    <h4>Activity 3.1: Singing Triads</h4>
+                    <p><strong>Task:</strong> In groups, practice singing triads. One group sings the root, one sings the third, one sings the fifth. Combine your voices to hear the harmony. Start with C major triad (C - E - G).</p>
+                </div>
+
+                <h3>Lesson 3.2: Chord Progressions</h3>
+                <p>A <strong>chord progression</strong> is a sequence of chords played one after another.</p>
+                <p><strong>Common progressions:</strong> I - IV - V - I (C - F - G - C); I - V - vi - IV (C - G - Am - F).</p>
+
+                <div class="activity">
+                    <h4>Activity 3.2: Identifying Chord Progressions</h4>
+                    <p><strong>Task:</strong> Listen to a familiar song (hymn, gospel, Afrobeats). Try to identify the chord progression. Can you hear where the harmony changes?</p>
+                </div>
+
+                <h3>Lesson 3.3: Improvisation</h3>
+                <p><strong>Improvisation</strong> is the art of creating music spontaneously.</p>
+                <p><strong>Tips:</strong> Start with a simple scale. Limit yourself to a few notes. Listen to the chord progression. Don't be afraid of mistakes! Create short melodic phrases and repeat or vary them.</p>
+
+                <div class="activity">
+                    <h4>Activity 3.3: Improvising with Voice or Instrument</h4>
+                    <p><strong>Task:</strong> Using a simple chord progression (C - G - Am - F), practice improvising a melody using your voice or a melodic instrument. Record yourself and reflect on what you liked and what you would change.</p>
+                </div>
+
+                <div class="review-questions">
+                    <h3>Chapter 3 Review Questions</h3>
+                    <ol>
+                        <li>What is a triad? Write the notes of the I, IV, and V triads in C major.</li>
+                        <li>What is a chord progression? Give one example.</li>
+                        <li>Describe one tip for beginning to improvise.</li>
+                        <li><strong>Practical Task:</strong> In a group, choose a simple chord progression. Assign one person to play chords while others improvise melodies. Record and write a reflection.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chapter 4: Performing Arts - Dance and Drama -->
+        <div id="chapter4" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 4</div>
+                <h2>Performing Arts - Dance and Drama</h2>
+            </div>
+            <div class="chapter-content">
+                <p>In Basic 9, you will bring together your skills to create and perform a <strong>dance drama</strong>—a performance that combines dance, drama, and music to tell a story or address a topical issue.</p>
+
+                <h3>Lesson 4.1: Stage Positions and Movement</h3>
+                <p><strong>Stage Positions (Audience View):</strong></p>
+                <ul>
+                    <li><strong>Upstage (US):</strong> Farthest from audience</li>
+                    <li><strong>Downstage (DS):</strong> Closest to audience</li>
+                    <li><strong>Stage Left (SL):</strong> Left side from performer's perspective</li>
+                    <li><strong>Stage Right (SR):</strong> Right side from performer's perspective</li>
+                    <li><strong>Centre Stage (C):</strong> Middle of stage</li>
+                </ul>
+                <p><strong>Performance Levels:</strong> Low (sitting, crawling), Medium (standing, kneeling), High (jumping, reaching up).</p>
+
+                <div class="activity">
+                    <h4>Activity 4.1: Stage Movement Exercise</h4>
+                    <p><strong>Task:</strong> In groups, create a short sequence of movements across the stage. Use at least three different stage positions and two different performance levels. Tell a simple story through movement.</p>
+                </div>
+
+                <h3>Lesson 4.2: Creating a Dance Drama</h3>
+                <p><strong>Steps to Creating a Dance Drama:</strong></p>
+                <ol>
+                    <li><strong>Choose a Theme:</strong> Climate change, "galamsey," sanitation, water conservation, health issues.</li>
+                    <li><strong>Research:</strong> Gather facts and perspectives on your theme.</li>
+                    <li><strong>Develop a Story:</strong> Beginning (introduce problem) → Middle (conflict) → End (resolution).</li>
+                    <li><strong>Create Characters:</strong> Realistic or symbolic.</li>
+                    <li><strong>Choreograph Dance:</strong> Use levels, rhythms, dynamics.</li>
+                    <li><strong>Write Dialogue:</strong> Simple dialogue that advances the story.</li>
+                    <li><strong>Rehearse:</strong> Practice timing, transitions, clarity.</li>
+                    <li><strong>Perform:</strong> Present to audience.</li>
+                    <li><strong>Reflect:</strong> Discuss what worked and what could improve.</li>
+                </ol>
+
+                <div class="project">
+                    <h4>Project 4.2: Dance Drama Project</h4>
+                    <p><strong>Task:</strong> In groups, create a short dance drama (5-10 minutes) on a topical issue in your community. Examples: effects of "galamsey," importance of sanitation, deforestation, celebration of a festival.</p>
+                </div>
+
+                <h3>Lesson 4.3: Performance Review and Appraisal</h3>
+                <p><strong>Questions for Performance Review:</strong> What was the story/message? Was it clear? How did movement express emotions? Was dialogue clear? How did music support the story? What will you remember?</p>
+
+                <div class="activity">
+                    <h4>Activity 4.3: Peer Evaluation</h4>
+                    <p><strong>Task:</strong> Watch another group's dance drama. Write a short review including two things done well, one suggestion for improvement, and your overall impression.</p>
+                </div>
+
+                <div class="review-questions">
+                    <h3>Chapter 4 Review Questions</h3>
+                    <ol>
+                        <li>Which stage position is closest to the audience? Which is farthest?</li>
+                        <li>What are the three performance levels? Give an example of a movement for each.</li>
+                        <li>What is a dance drama? List the steps to create one.</li>
+                        <li><strong>Practical Task:</strong> Perform your dance drama. Write a reflection on the theme, process, challenges, collaboration, and audience feedback.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chapter 5: Connections in Local and Global Cultures -->
+        <div id="chapter5" class="chapter">
+            <div class="chapter-header">
+                <div class="chapter-number">Chapter 5</div>
+                <h2>Connections in Local and Global Cultures</h2>
+            </div>
+            <div class="chapter-content">
+                <p>In Basic 9, you will broaden your perspective to explore the creative arts of <strong>Africa</strong>—prominent visual artists, musicians, dancers, and dramatists, and how their work reflects history, culture, and contemporary issues.</p>
+
+                <h3>Lesson 5.1: Prominent African Visual Artists</h3>
+                <p><strong>Ablade Glover (Ghana):</strong> Large, colourful paintings of market scenes, urban life. Uses bold impasto and vibrant colours. Founder of Artists Alliance Gallery.</p>
+                <p><strong>El Anatsui (Ghana/Nigeria):</strong> Large-scale installations from recycled bottle caps and aluminium. Works explore consumption, waste, history, transformation.</p>
+                <p><strong>Dorothy Amenuke (Ghana):</strong> Fibre arts and sculpture using natural materials like raffia, clay, wood. Explores cultural traditions and women's roles.</p>
+
+                <div class="activity">
+                    <h4>Activity 5.1: Artist Research Presentation</h4>
+                    <p><strong>Task:</strong> Choose one African visual artist. Create a presentation with biography, images of their work, description of style and themes, and why you chose them.</p>
+                </div>
+
+                <h3>Lesson 5.2: African Music - Indigenous and Popular</h3>
+                <p><strong>Indigenous African Music:</strong> Linked to community events. Uses drums, rattles, flutes. Call-and-response form. Examples: Adowa, Kpanlogo (Ghana); Talking drum (Nigeria); Isicathamiya (South Africa).</p>
+                <p><strong>Popular African Music:</strong> Blends traditional rhythms with jazz, pop, hip-hop. Addresses social issues. Examples: Afrobeats (Burna Boy, Wizkid); Hiplife (Sarkodie, Stonebwoy).</p>
+
+                <div class="activity">
+                    <h4>Activity 5.2: Compare and Contrast</h4>
+                    <p><strong>Task:</strong> Research one indigenous and one popular African musical genre. Compare instruments, performance context, song themes, dance styles. Write a paragraph explaining influences.</p>
+                </div>
+
+                <h3>Lesson 5.3: African Dance and Drama</h3>
+                <p><strong>Key Concepts:</strong></p>
+                <ul>
+                    <li><strong>Polyrhythm:</strong> Multiple rhythms played simultaneously.</li>
+                    <li><strong>Polycentrism:</strong> Movement originating from different body parts simultaneously.</li>
+                    <li><strong>Storytelling:</strong> Dances and dramas that teach moral lessons or preserve history.</li>
+                </ul>
+
+                <div class="activity">
+                    <h4>Activity 5.3: Watching and Analysing an African Film</h4>
+                    <p><strong>Task:</strong> Watch a scene from an African film (Nollywood or Ghanaian movie). Write an appreciation report on acting, drama, music, dance, and cultural context.</p>
+                </div>
+
+                <div class="project">
+                    <h4>Project 5.4: Create and Perform</h4>
+                    <p><strong>Task:</strong> In groups, create a short performance inspired by an African cultural form: a short play based on a traditional story, a dance piece using African rhythms, or a musical composition blending indigenous and modern elements. Perform and explain your inspiration.</p>
+                </div>
+
+                <div class="review-questions">
+                    <h3>Chapter 5 Review Questions</h3>
+                    <ol>
+                        <li>Name three prominent African visual artists and describe one work by each.</li>
+                        <li>What are two characteristics of indigenous African music?</li>
+                        <li>Describe the concepts of polyrhythm and polycentrism in African dance.</li>
+                        <li>Choose one African artist or performer who inspired you. Explain why and how you would incorporate what you learned into your own work.</li>
+                        <li><strong>Extended Response:</strong> How do African visual artists, musicians, and performers use their work to address environmental and social issues? Give specific examples.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Glossary -->
+        <div id="glossary" class="glossary">
+            <div class="glossary-header">
+                <h2>Glossary of Key Terms</h2>
+            </div>
+            <div class="glossary-content">
+                <div class="glossary-item"><strong>Assemblage</strong> – A 3-D artwork created by combining found objects or non-traditional materials.</div>
+                <div class="glossary-item"><strong>Casting</strong> – A process of creating a 3-D form by pouring liquid material into a mould.</div>
+                <div class="glossary-item"><strong>Chord Progression</strong> – A sequence of chords played one after another.</div>
+                <div class="glossary-item"><strong>Creativity</strong> – The ability to generate new and original ideas.</div>
+                <div class="glossary-item"><strong>Design Process</strong> – A structured approach to solving problems creatively (define, brief, research, ideate, prototype, test, refine).</div>
+                <div class="glossary-item"><strong>Form</strong> – The three-dimensional quality of an object (height, width, depth).</div>
+                <div class="glossary-item"><strong>Improvisation</strong> – The art of creating music spontaneously.</div>
+                <div class="glossary-item"><strong>Innovation</strong> – The process of turning a creative idea into a practical solution.</div>
+                <div class="glossary-item"><strong>Origami</strong> – The Japanese art of paper folding.</div>
+                <div class="glossary-item"><strong>Polycentrism</strong> – In African dance, movement originating from different body parts simultaneously.</div>
+                <div class="glossary-item"><strong>Polyrhythm</strong> – Multiple rhythms played simultaneously.</div>
+                <div class="glossary-item"><strong>Proportion</strong> – The relationship between the sizes of different parts of a design.</div>
+                <div class="glossary-item"><strong>Shading</strong> – Using techniques like hatching or stippling to create the illusion of form.</div>
+                <div class="glossary-item"><strong>Triad</strong> – A three-note chord consisting of a root, third, and fifth.</div>
+                <div class="glossary-item"><strong>Value</strong> – The lightness or darkness of a colour.</div>
+                <div class="glossary-item"><strong>Variety</strong> – The use of different elements in a design to create interest.</div>
+            </div>
+        </div>
+
+        <!-- Final Review Section -->
+        <div id="review" class="chapter">
+            <div class="chapter-header">
+                <h2>Comprehensive Review Questions</h2>
+            </div>
+            <div class="chapter-content">
+                <h3>Section A: Multiple Choice</h3>
+                <ol>
+                    <li>Which element of design refers to the three-dimensional quality of an object? (A) Value (B) Shape (C) Form (D) Texture</li>
+                    <li>The lightness or darkness of a colour is called: (A) Form (B) Value (C) Proportion (D) Variety</li>
+                    <li>Which shading technique uses small dots to create tone? (A) Hatching (B) Cross-hatching (C) Stippling (D) Blending</li>
+                    <li>The process of pouring liquid material into a mould is called: (A) Assemblage (B) Casting (C) Folding (D) Modelling</li>
+                    <li>A three-note chord is called a: (A) Scale (B) Triad (C) Progression (D) Melody</li>
+                    <li>Which Ghanaian artist is known for large-scale installations made from recycled bottle caps? (A) Ablade Glover (B) El Anatsui (C) Dorothy Amenuke (D) Theodosia Okoh</li>
+                    <li>In African dance, movement originating from multiple body parts simultaneously is called: (A) Polyrhythm (B) Polycentrism (C) Call and response (D) Syncopation</li>
+                </ol>
+
+                <h3>Section B: Short Answer</h3>
+                <ol start="8">
+                    <li>Explain the difference between creativity and innovation. Give one example of each.</li>
+                    <li>Describe two shading techniques and explain how they create the illusion of depth.</li>
+                    <li>List the seven steps of the design process in order.</li>
+                    <li>What is a triad? Write the notes of the I, IV, and V triads in C major.</li>
+                    <li>Name two prominent African visual artists and briefly describe their work.</li>
+                    <li>What is the difference between indigenous and popular African music? Give one example of each.</li>
+                </ol>
+
+                <h3>Section C: Extended Response</h3>
+                <ol start="14">
+                    <li><strong>Design Process:</strong> A local farmer needs a better way to carry harvested crops. Using the design process, explain step by step how you would design a solution. Include a sketch.</li>
+                    <li><strong>Visual Arts:</strong> You are asked to create an artwork raising awareness about keeping the environment clean. Describe your artwork, materials, techniques, message, and display.</li>
+                    <li><strong>Music:</strong> Your group will perform at an assembly on "Protecting Our Water Bodies." Describe how you would use music to convey this message—instruments, style, structure.</li>
+                    <li><strong>Dance and Drama:</strong> Create a dance drama about "galamsey" in Ghana. Describe the story, characters, how dance expresses conflict, and the resolution.</li>
+                    <li><strong>Connections:</strong> How do African artists use their work to address social issues? Give specific examples from visual arts, music, and dance/drama.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Creative Arts and Design for Common Core - Basic 9 Textbook</p>
+        <p>Based on the NaCCA Common Core Programme Curriculum | September 2020</p>
+        <p>© National Council for Curriculum and Assessment (NaCCA) | For Training Purposes</p>
+    </div>
+</body>
+</html>
